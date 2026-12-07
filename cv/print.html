@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Hamdino — Forward Deployed Engineer</title>
+<style>
+  @page { size: A4; margin: 11mm 13mm 10mm 13mm; }
+  :root{
+    --ink:#121a2b;
+    --muted:#4d596c;
+    --line:#dfe5ee;
+    --accent:#6d28d9;
+    --soft:#f5f2ff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    font-size:8.8pt;
+    line-height:1.32;
+    -webkit-print-color-adjust:exact;
+    print-color-adjust:exact;
+  }
+  a{color:var(--ink);text-decoration:none}
+  .name{
+    font-size:22pt;line-height:1;letter-spacing:-.02em;font-weight:800;margin:0;
+  }
+  .role{
+    margin-top:3pt;font-size:10.4pt;font-weight:700;color:var(--accent);letter-spacing:.01em;
+  }
+  .contact{
+    margin-top:3.5pt;color:var(--muted);font-size:8.2pt;line-height:1.45;
+  }
+  .contact a{color:var(--muted)}
+  .mobility{
+    margin-top:2pt;font-size:8.2pt;color:var(--muted);
+  }
+  .mobility strong{color:var(--ink)}
+  .rule{height:2px;margin:6pt 0 0;background:linear-gradient(90deg,var(--accent),#a78bfa 55%,#e9e3ff);border-radius:2px}
+  .summary{margin:8pt 0 0;font-size:9.3pt;line-height:1.4}
+  .summary strong{color:var(--ink)}
+  .section{margin-top:8.5pt}
+  .section h2{
+    margin:0 0 4pt;font-size:8.9pt;font-weight:800;letter-spacing:.13em;text-transform:uppercase;
+    color:var(--accent);border-bottom:1px solid var(--line);padding-bottom:2pt;
+  }
+  ul{margin:0;padding-left:11pt}
+  li{margin:0 0 2pt;padding-left:1pt}
+  .cols{columns:2;column-gap:16pt;padding-left:11pt;margin:0}
+  .cols li{break-inside:avoid;margin-bottom:2.5pt}
+  .skills p{margin:0 0 2.5pt}
+  .skills strong{color:var(--ink)}
+  .project{
+    border:1px solid var(--line);border-left:3px solid var(--accent);background:var(--soft);
+    padding:6pt 8pt;border-radius:3px;break-inside:avoid;
+  }
+  .project h3{margin:0;font-size:9.8pt;font-weight:800}
+  .project .p-sub{color:var(--accent);font-size:8.2pt;font-weight:700;margin:1pt 0 3pt}
+  .project p{margin:0 0 2pt}
+  .project strong{color:var(--ink)}
+  .project .stack{color:var(--muted);font-size:8.2pt}
+  .proj-list{margin:0;padding:0;list-style:none}
+  .proj-list li{
+    margin:0 0 3.5pt;padding-left:0;break-inside:avoid;
+  }
+  .proj-list b{color:var(--ink)}
+  .proj-list .tag{
+    display:inline-block;font-size:7.2pt;font-weight:800;letter-spacing:.05em;text-transform:uppercase;
+    color:var(--accent);background:var(--soft);border:1px solid #e4dcfb;border-radius:999px;
+    padding:1pt 5pt;margin-right:4pt;vertical-align:1pt;
+  }
+  .job{margin:0 0 6pt;break-inside:avoid}
+  .job-head{display:flex;justify-content:space-between;align-items:baseline;gap:10pt}
+  .job-title{margin:0;font-size:9.7pt;font-weight:800;letter-spacing:-.005em}
+  .job-meta{color:var(--muted);font-size:8.1pt;white-space:nowrap}
+  .job-sub{color:var(--muted);font-size:8.3pt;font-weight:600;margin:0 0 2pt}
+  .footer-grid{display:grid;grid-template-columns:1.2fr .8fr;column-gap:16pt}
+  .note{
+    margin-top:6pt;color:var(--muted);font-size:7.9pt;border-top:1px solid var(--line);padding-top:3.5pt;
+  }
+  .note a{color:var(--accent)}
+  @media print{ .no-print{display:none!important} }
+</style>
+</head>
+<body>
+
+<header>
+  <h1 class="name">MOHAMED HAMDINO</h1>
+  <div class="role">Forward Deployed Engineer &middot; Solutions Engineer &middot; Software Engineer</div>
+  <div class="contact">
+    Cairo, Egypt &middot; +20 155 6666 389 &middot; +966 53 845 7121 &middot;
+    <a href="mailto:mohumed.hamdino@gmail.com">mohumed.hamdino@gmail.com</a><br>
+    <a href="https://www.linkedin.com/in/mohamed-hamdino-252979165/">linkedin.com/in/mohamed-hamdino-252979165</a> &middot;
+    <a href="https://github.com/mhamdimno">github.com/mhamdimno</a> &middot;
+    <a href="https://mhamdimno.github.io/mywebsite/">mhamdimno.github.io/mywebsite</a> &middot;
+    <a href="https://www.udemy.com/user/mhamdino/">udemy.com/user/mhamdino</a>
+  </div>
+  <div class="mobility">
+    <strong>Open to relocation:</strong> Riyadh / Saudi Arabia / GCC &middot;
+    <strong>Arabic</strong> native &middot; <strong>English</strong> professional &middot; KSA client experience
+  </div>
+  <div class="rule"></div>
+</header>
+
+<p class="summary">
+  <strong>Forward Deployed Engineer and software engineer with 7+ years and 80+ published apps.</strong> I embed with
+  customer teams, map how the work is really done, integrate the systems they already run, and ship AI-assisted
+  products end-to-end &mdash; discovery &rarr; prototype &rarr; production &mdash; with evaluation, guardrails and
+  human-in-the-loop controls. Strong mobile (Flutter, native iOS) and backend (Laravel, Node.js, Python) background,
+  plus n8n workflow automation and MLOps fundamentals. KSA market experience with Saudi clients; open to relocation.
+</p>
+
+<section class="section">
+  <h2>Core Capabilities</h2>
+  <ul class="cols">
+    <li>Forward Deployed Engineering, Solutions Engineering, Customer Engineering, Integration Engineering</li>
+    <li>Customer discovery, technical discovery, PoC, solution architecture, implementation, customer enablement</li>
+    <li>Legacy integration: REST APIs, SQL, CSV exports, e-mail/PDF ingestion, webhooks</li>
+    <li>AI/LLM integration: structured extraction, prompt engineering, evaluation, guardrails, HITL</li>
+    <li>Automation: n8n workflows, Node.js functions, API orchestration, approvals, audit logging</li>
+    <li>Delivery: production rollout, observability, stakeholder management, Agile/Scrum, pre-sales support</li>
+  </ul>
+</section>
+
+<section class="section">
+  <h2>Selected FDE Project</h2>
+  <div class="project">
+    <h3>Tawseem &mdash; AI Claims Reconciliation</h3>
+    <div class="p-sub">Independent FDE portfolio project &middot; Saudi healthcare simulation &middot; 2026</div>
+    <p>
+      Built an end-to-end AI reconciliation system for a simulated Saudi hospital network: reads payer remittances
+      (letters, tables, PDFs), matches every line to a claim, quantifies recoverable deductions, and posts only
+      after human approval.
+    </p>
+    <p>
+      <strong>Architecture:</strong> the LLM extracts language with source quotes and confidence; deterministic code
+      computes every amount and decision; a human approval gate writes to the HIMS with a full audit trail.
+      <strong>Result:</strong> 21 payer letters &rarr; 30 claims read, matched and classified in minutes; 100%
+      financial correctness on the synthetic evaluation set; SAR 143,010 of potential recovery surfaced.
+    </p>
+    <p class="stack">
+      <strong>Stack:</strong> Python, Flask, SQLite, pandas, pydantic-ai, DeepSeek V4.1 Flash, vanilla JavaScript,
+      Playwright, ffmpeg. &nbsp;<strong>Case study:</strong> mhamdimno.github.io/mywebsite/projects/tawseem/
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Selected Projects &mdash; Laravel, Automation &amp; MLOps</h2>
+  <ul class="proj-list">
+    <li>
+      <span class="tag">Laravel</span><b>Consulting Idea &mdash; Healthcare Consultation Platform.</b>
+      API + admin for appointment scheduling, video calls, full chat and payments; role-based access and CI/CD.
+    </li>
+    <li>
+      <span class="tag">Laravel</span><b>Shpino E-commerce &mdash; Multi-vendor Commerce Backend.</b>
+      Catalog, cart, orders, payments, shipping and admin; REST API consumed by a Flutter storefront.
+    </li>
+    <li>
+      <span class="tag">Laravel</span><b>Team Pro &mdash; Services Marketplace Backend.</b>
+      Provider/client roles, time-slot booking, payments, notifications and admin reporting.
+    </li>
+    <li>
+      <span class="tag">n8n + Node.js</span><b>AI Document Intake Automation.</b>
+      Webhook/email trigger &rarr; PDF parsing &rarr; LLM extraction &rarr; validation &rarr; Google Sheets/CRM
+      &rarr; Slack approval; retries, error handling and audit logging.
+    </li>
+    <li>
+      <span class="tag">MLOps</span><b>LLM Evaluation Harness &mdash; Tawseem.</b>
+      Python evaluation dataset, extraction and financial-correctness metrics, confidence/source-quote checks,
+      and regression gates in CI.
+    </li>
+    <li>
+      <span class="tag">MLOps</span><b>Model Serving &amp; Monitoring Lab.</b>
+      Dockerized FastAPI/Flask model endpoint, CI/CD deployment, request logging, latency/error metrics,
+      drift checks and alerting &mdash; foundational MLOps portfolio.
+    </li>
+  </ul>
+</section>
+
+<section class="section">
+  <h2>Experience</h2>
+
+  <div class="job">
+    <div class="job-head">
+      <h3 class="job-title">LockerSuites &mdash; USA (Remote)</h3>
+      <span class="job-meta">Feb 2022 &ndash; Present</span>
+    </div>
+    <div class="job-sub">Mobile Developer &middot; Flutter + Native iOS</div>
+    <ul>
+      <li>Build and maintain Flutter + native iOS apps for a US startup: Flutter web, QR scanner, CallKit, clean architecture; led the mobile team and shared base code.</li>
+      <li>Own two apps from scratch (Cubit, Mason, GetX, maps) and work directly with founders in English from discovery to App Store / Google Play release, QA and post-launch.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <h3 class="job-title">Awamer Alshabaka &mdash; Saudi Arabia</h3>
+      <span class="job-meta">Jul 2020 &ndash; Jul 2022</span>
+    </div>
+    <div class="job-sub">iOS Developer</div>
+    <ul>
+      <li>Led iOS development for 20+ native Swift apps from scratch across e-commerce, chat and real estate; supported and enhanced 15 existing apps.</li>
+      <li>Delivered large-scale features with MVVM, VIPER, modular architecture, unit tests, CI/CD and App Store release.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <h3 class="job-title">Albawariq &mdash; Saudi Arabia (Remote)</h3>
+      <span class="job-meta">Jan 2021 &ndash; Jun 2025</span>
+    </div>
+    <div class="job-sub">Flutter Developer &amp; Trainer</div>
+    <ul>
+      <li>Delivered 8+ Flutter apps across sectors, including payments, maps, background tasks and custom UI.</li>
+      <li>Trained junior Flutter developers, reviewed code and raised team delivery quality.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <h3 class="job-title">Freelance &mdash; Mobile, Laravel &amp; Node.js</h3>
+      <span class="job-meta">2018 &ndash; Present</span>
+    </div>
+    <div class="job-sub">Mobile / Backend Developer &middot; Project Manager</div>
+    <ul>
+      <li>Delivered 40+ mobile apps and Laravel/Node.js backends for clients across the GCC and Egypt; handled Agile delivery, client communication and project management.</li>
+      <li>Built REST APIs, payments, chat, maps, notifications and admin panels; integrated third-party services and led release cycles end-to-end.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <h3 class="job-title">Bremix &mdash; Mansoura, Egypt</h3>
+      <span class="job-meta">Jul 2018 &ndash; Jun 2020</span>
+    </div>
+    <div class="job-sub">iOS Developer</div>
+    <ul>
+      <li>Fixed production bugs and optimized performance for 4+ apps, improving stability and user experience.</li>
+      <li>Built features with Firebase, chat, REST APIs, multipart uploads, maps, localization, notifications and responsive Auto Layout.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <p><strong>FDE &amp; Delivery:</strong> Forward Deployed Engineering, Solutions Engineering, Customer Engineering, Integration Engineering, Technical Discovery, Customer Discovery, Proof of Concept (PoC), Solution Architecture, Implementation, Customer Enablement, Stakeholder Management, Pre-Sales Support, Agile, Scrum.</p>
+    <p><strong>Languages:</strong> Swift, Objective-C, Dart, PHP, Python, JavaScript, TypeScript, Node.js, SQL, Bash.</p>
+    <p><strong>Mobile:</strong> iOS, SwiftUI, UIKit, Flutter, Bloc, Cubit, GetX, Provider, Riverpod, Clean Architecture, MVVM, VIPER, TDD, Fastlane, Codemagic, GitHub Actions, Flutter Web, QR scanning, CallKit, maps, in-app purchases.</p>
+    <p><strong>Backend &amp; APIs:</strong> Laravel, Node.js, Flask, REST APIs, Webhooks, MySQL, SQLite, authentication, role-based access, payments (Stripe, Apple Pay, Google Pay), PDF/e-mail parsing, admin panels.</p>
+    <p><strong>Automation:</strong> n8n, Node.js functions, cron, webhooks, Google Sheets, Slack, email automation, workflow orchestration, human approval, retries, audit logging.</p>
+    <p><strong>AI &amp; MLOps:</strong> LLM integration, OpenAI-compatible APIs, prompt engineering, structured extraction, evaluation harnesses, guardrails, human-in-the-loop, model monitoring, MLflow, Docker, CI/CD, observability.</p>
+    <p><strong>Cloud &amp; DevOps:</strong> AWS, Azure, Docker, CI/CD, Git, GitHub Actions, Linux, logging, monitoring, cost optimization.</p>
+    <p><strong>Data:</strong> SQL, MySQL, SQLite, pandas, ETL, data validation, CSV/PDF ingestion, dashboards, reporting.</p>
+  </div>
+</section>
+
+<div class="footer-grid">
+  <section class="section">
+    <h2>Leadership &amp; Teaching</h2>
+    <ul>
+      <li><strong>Udemy Instructor</strong> &mdash; 9,000+ students; created and delivered mobile development courses.</li>
+      <li><strong>Tech Lead &amp; Project Manager</strong> &mdash; led mobile teams, owned delivery quality, timelines and stakeholder communication.</li>
+      <li><strong>Technical trainer</strong> &mdash; mentored developers and ran hands-on Flutter/iOS training.</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Education</h2>
+    <ul style="list-style:none;padding-left:0">
+      <li style="margin-bottom:3pt">
+        <strong>BSc, Electrical Engineering</strong><br>
+        <span style="color:var(--muted);font-size:8.3pt">Electrical &amp; Communication &middot; Mansoura University &middot; 2013&ndash;2018</span>
+      </li>
+    </ul>
+    <h2 style="margin-top:6pt">Languages</h2>
+    <p style="margin:0 0 2pt"><strong>Arabic</strong> &mdash; Native</p>
+    <p style="margin:0"><strong>English</strong> &mdash; Professional</p>
+  </section>
+</div>
+
+<p class="note">
+  Portfolio and case study: <a href="https://mhamdimno.github.io/mywebsite/">mhamdimno.github.io/mywebsite</a> &middot;
+  Code: <a href="https://github.com/mhamdimno">github.com/mhamdimno</a> &middot;
+  Open to forward-deployed, solutions, integration and AI engineering roles in Saudi Arabia and the GCC.
+</p>
+
+</body>
+</html>

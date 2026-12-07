@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>CV — Mohamed Hamdino | Forward Deployed Engineer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Mohamed Hamdino — Forward Deployed Engineer and Software Engineer. FDE case study, mobile and backend engineering background, PDF CV.">
+
+    <!-- Template Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Poppins:400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,400i,600,600i,700" rel="stylesheet">
+
+    <!-- Template CSS Files -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/preloader.min.css" rel="stylesheet">
+    <link href="css/circle.css" rel="stylesheet">
+    <link href="css/font-awesome.min.css" rel="stylesheet">
+    <link href="css/fm.revealator.jquery.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+
+    <!-- Modernizr JS File -->
+    <script src="js/modernizr.custom.js"></script>
+
+    <style>
+        .cv-page {
+            --cv-ink: #141b2d;
+            --cv-muted: #5b6678;
+            --cv-line: #e6e9f0;
+            --cv-soft: #f5f2ff;
+            --cv-accent: #6d28d9;
+            --cv-accent-2: #8a2be2;
+        }
+        .cv-page .main-content { padding-bottom: 70px; }
+        .cv-shell {
+            background: #fff;
+            border: 1px solid var(--cv-line);
+            border-radius: 20px;
+            padding: 42px 46px 34px;
+            box-shadow: 0 40px 90px -60px rgba(20, 27, 45, .55);
+            color: var(--cv-ink);
+        }
+        .cv-eyebrow {
+            font: 700 11px/1.4 'Open Sans', sans-serif;
+            letter-spacing: .17em;
+            text-transform: uppercase;
+            color: var(--cv-accent);
+        }
+        .cv-name {
+            margin: 8px 0 0;
+            font: 800 52px/1 'Poppins', sans-serif;
+            letter-spacing: -.035em;
+            color: var(--cv-ink);
+        }
+        .cv-role {
+            margin: 8px 0 0;
+            font: 700 18px/1.35 'Poppins', sans-serif;
+            color: var(--cv-accent);
+        }
+        .cv-lead {
+            margin: 16px 0 0;
+            max-width: 760px;
+            font: 400 14.5px/1.65 'Open Sans', sans-serif;
+            color: #394456;
+        }
+        .cv-lead strong { color: var(--cv-ink); }
+        .cv-contact {
+            margin-top: 16px;
+            font: 400 13px/1.7 'Open Sans', sans-serif;
+            color: var(--cv-muted);
+        }
+        .cv-contact a { color: var(--cv-muted); text-decoration: none; }
+        .cv-contact a:hover { color: var(--cv-accent); }
+        .cv-contact .sep { color: #c3cad6; padding: 0 7px; }
+        .cv-reloc {
+            margin-top: 8px;
+            font: 600 12.5px/1.55 'Open Sans', sans-serif;
+            color: var(--cv-muted);
+        }
+        .cv-reloc strong { color: var(--cv-ink); }
+        .cv-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 22px;
+        }
+        .cv-page .btn-about {
+            display: inline-block;
+            padding: 12px 22px;
+            font-size: 12px;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+            font-weight: 700;
+            border-radius: 999px;
+            line-height: 1;
+        }
+        .cv-page .btn-ghost {
+            background: transparent;
+            color: var(--cv-accent);
+            border: 1px solid #d9cffb;
+            box-shadow: none;
+        }
+        .cv-page .btn-ghost:hover { background: var(--cv-soft); }
+        .cv-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px;
+            margin: 30px 0 34px;
+            padding: 20px 22px;
+            background: linear-gradient(120deg, #faf8ff, #f4f7fb);
+            border: 1px solid var(--cv-line);
+            border-radius: 16px;
+        }
+        .cv-stats b {
+            display: block;
+            font: 800 26px/1 'Poppins', sans-serif;
+            color: var(--cv-ink);
+            letter-spacing: -.02em;
+        }
+        .cv-stats span {
+            display: block;
+            margin-top: 4px;
+            font: 600 11px/1.3 'Open Sans', sans-serif;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+            color: var(--cv-muted);
+        }
+        .cv-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.55fr) minmax(0, .9fr);
+            gap: 38px;
+            align-items: start;
+        }
+        .cv-sec { margin-bottom: 30px; }
+        .cv-sec:last-child { margin-bottom: 0; }
+        .cv-sec > h2 {
+            margin: 0 0 15px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--cv-line);
+            font: 800 11.5px/1.3 'Poppins', sans-serif;
+            letter-spacing: .16em;
+            text-transform: uppercase;
+            color: var(--cv-accent);
+        }
+        .cv-job { margin-bottom: 20px; }
+        .cv-job:last-child { margin-bottom: 0; }
+        .cv-job-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 14px;
+        }
+        .cv-job h3 {
+            margin: 0;
+            font: 700 16px/1.35 'Poppins', sans-serif;
+            color: var(--cv-ink);
+            letter-spacing: -.01em;
+        }
+        .cv-job .when {
+            font: 600 11.5px/1.4 'Open Sans', sans-serif;
+            color: var(--cv-muted);
+            white-space: nowrap;
+            letter-spacing: .02em;
+        }
+        .cv-job .where {
+            margin: 2px 0 7px;
+            font: 600 12.5px/1.45 'Open Sans', sans-serif;
+            color: var(--cv-muted);
+        }
+        .cv-list {
+            margin: 0;
+            padding-left: 18px;
+        }
+        .cv-list li {
+            margin: 0 0 6px;
+            font: 400 13.5px/1.6 'Open Sans', sans-serif;
+            color: #2c3648;
+        }
+        .cv-list li:last-child { margin-bottom: 0; }
+        .cv-list strong { color: var(--cv-ink); }
+        .cv-project {
+            padding: 18px 20px;
+            background: var(--cv-soft);
+            border: 1px solid #e4dcfb;
+            border-left: 4px solid var(--cv-accent);
+            border-radius: 12px;
+        }
+        .cv-project h3 {
+            margin: 0;
+            font: 700 16px/1.35 'Poppins', sans-serif;
+            color: var(--cv-ink);
+        }
+        .cv-project .p-sub {
+            margin: 3px 0 10px;
+            font: 700 11.5px/1.4 'Open Sans', sans-serif;
+            letter-spacing: .04em;
+            color: var(--cv-accent);
+        }
+        .cv-project p {
+            margin: 0 0 8px;
+            font: 400 13.5px/1.6 'Open Sans', sans-serif;
+            color: #2c3648;
+        }
+        .cv-project p:last-child { margin-bottom: 0; }
+        .cv-project .stack { color: var(--cv-muted); font-size: 12.5px; }
+        .cv-proj-list { margin: 0; padding: 0; list-style: none; }
+        .cv-proj-list li {
+            margin: 0 0 13px;
+            font: 400 13.4px/1.6 'Open Sans', sans-serif;
+            color: #2c3648;
+        }
+        .cv-proj-list li:last-child { margin-bottom: 0; }
+        .cv-proj-list b { color: var(--cv-ink); }
+        .cv-proj-list .tag {
+            display: inline-block;
+            margin-right: 6px;
+            padding: 3px 8px;
+            border: 1px solid #e4dcfb;
+            border-radius: 999px;
+            background: var(--cv-soft);
+            font: 800 9.5px/1.2 'Open Sans', sans-serif;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+            color: var(--cv-accent);
+            vertical-align: 1px;
+        }
+        .cv-side .cv-sec > h2 { font-size: 10.5px; }
+        .cv-side .cv-list li { font-size: 12.8px; }
+        .cv-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        .cv-tags li {
+            padding: 7px 11px;
+            border: 1px solid #e2e6ef;
+            border-radius: 999px;
+            background: #fbfcfe;
+            font: 600 11.5px/1.2 'Open Sans', sans-serif;
+            color: #3c485c;
+        }
+        .cv-facts {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        .cv-facts li {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 8px 0;
+            border-bottom: 1px dashed #e6e9f0;
+            font: 400 12.8px/1.5 'Open Sans', sans-serif;
+            color: #2c3648;
+        }
+        .cv-facts li:last-child { border-bottom: 0; }
+        .cv-facts b { color: var(--cv-ink); font-weight: 700; }
+        .cv-foot {
+            margin-top: 30px;
+            padding-top: 16px;
+            border-top: 1px solid var(--cv-line);
+            font: 400 12px/1.6 'Open Sans', sans-serif;
+            color: var(--cv-muted);
+        }
+        .cv-foot a { color: var(--cv-accent); text-decoration: none; }
+        @media (max-width: 991px) {
+            .cv-shell { padding: 30px 26px; }
+            .cv-name { font-size: 40px; }
+            .cv-grid { grid-template-columns: 1fr; gap: 0; }
+            .cv-stats { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 575px) {
+            .cv-shell { padding: 24px 18px; border-radius: 14px; }
+            .cv-name { font-size: 32px; }
+            .cv-role { font-size: 15px; }
+            .cv-stats { grid-template-columns: 1fr 1fr; padding: 16px; }
+            .cv-stats b { font-size: 22px; }
+            .cv-job-head { display: block; }
+            .cv-job .when { display: block; margin-top: 2px; }
+        }
+        @media print {
+            .header, .title-section, .cv-actions, .cv-page .main-content { padding: 0 !important; }
+            .header, .title-section, .cv-actions { display: none !important; }
+            .cv-shell { border: 0; box-shadow: none; padding: 0; }
+            .cv-stats { break-inside: avoid; }
+            .cv-job, .cv-project { break-inside: avoid; }
+        }
+    </style>
+</head>
+
+<body class="blog-post light cv-page">
+
+<!-- Header Starts -->
+<header class="header" id="navbar-collapse-toggle">
+    <!-- Fixed Navigation Starts -->
+    <ul class="icon-menu d-none d-lg-block revealator-slideup revealator-once revealator-delay1">
+        <li class="icon-box">
+            <i class="fa fa-home"></i>
+            <a href="index.html">
+                <h2>Home</h2>
+            </a>
+        </li>
+        <li class="icon-box">
+            <i class="fa fa-user"></i>
+            <a href="about.html">
+                <h2>About</h2>
+            </a>
+        </li>
+        <li class="icon-box">
+            <i class="fa fa-briefcase"></i>
+            <a href="portfolioIOS.html">
+                <h2>IOS</h2>
+            </a>
+        </li>
+        <li class="icon-box">
+            <i class="fa fa-briefcase"></i>
+            <a href="portfolioFlutter.html">
+                <h2>Flutter</h2>
+            </a>
+        </li>
+        <li class="icon-box">
+            <i class="fa fa-briefcase"></i>
+            <a href="portfolioLaravel.html">
+                <h2>Laravel</h2>
+            </a>
+        </li>
+        <li class="icon-box">
+            <i class="fa fa-code"></i>
+            <a href="portfolioFDE.html">
+                <h2>FDE</h2>
+            </a>
+        </li>
+        <li class="icon-box active">
+            <i class="fa fa-file-text-o"></i>
+            <a href="cv.html">
+                <h2>CV</h2>
+            </a>
+        </li>
+        <li class="icon-box">
+            <i class="fa fa-envelope-open"></i>
+            <a href="contact.html">
+                <h2>Contact</h2>
+            </a>
+        </li>
+    </ul>
+    <!-- Fixed Navigation Ends -->
+    <!-- Mobile Menu Starts -->
+    <nav role="navigation" class="d-block d-lg-none">
+        <div id="menuToggle">
+            <input type="checkbox" />
+            <span></span>
+            <span></span>
+            <span></span>
+            <ul class="list-unstyled" id="menu">
+                <li><a href="index.html"><i class="fa fa-home"></i><span>Home</span></a></li>
+                <li><a href="about.html"><i class="fa fa-user"></i><span>About</span></a></li>
+                <li><a href="portfolioIOS.html"><i class="fa fa-folder-open"></i><span>IOS</span></a></li>
+                <li><a href="portfolioFlutter.html"><i class="fa fa-folder-open"></i><span>Flutter</span></a></li>
+                <li><a href="portfolioLaravel.html"><i class="fa fa-folder-open"></i><span>Laravel</span></a></li>
+                <li><a href="portfolioFDE.html"><i class="fa fa-folder-open"></i><span>FDE</span></a></li>
+                <li class="active"><a href="cv.html"><i class="fa fa-file-text-o"></i><span>CV</span></a></li>
+                <li><a href="contact.html"><i class="fa fa-envelope-open"></i><span>Contact</span></a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Mobile Menu Ends -->
+</header>
+<!-- Header Ends -->
+
+<!-- Page Title Starts -->
+<section class="title-section text-left text-sm-center revealator-slideup revealator-once revealator-delay1">
+    <h1>my <span>CV</span></h1>
+    <span class="title-bg">resume</span>
+</section>
+<!-- Page Title Ends -->
+
+<!-- Main Content Starts -->
+<section class="main-content revealator-slideup revealator-once revealator-delay1">
+    <div class="container">
+        <div class="cv-shell">
+
+            <div class="cv-eyebrow">Forward Deployed Engineer &middot; Solutions Engineer &middot; Software Engineer</div>
+            <h1 class="cv-name">Mohamed Hamdino</h1>
+            <p class="cv-role">I ship AI-assisted software inside real customer systems.</p>
+
+            <p class="cv-lead">
+                <strong>Forward Deployed Engineer and software engineer with 7+ years and 80+ published apps.</strong>
+                I embed with customer teams, map how the work is really done, integrate the systems they already run,
+                and ship AI-assisted products end-to-end &mdash; discovery &rarr; prototype &rarr; production &mdash;
+                with evaluation, guardrails and human-in-the-loop controls. Strong mobile (Flutter, native iOS) and
+                backend (Laravel, Node.js, Python) background, plus n8n workflow automation and MLOps fundamentals.
+                KSA market experience with Saudi clients; open to relocation.
+            </p>
+
+            <div class="cv-contact">
+                <a href="mailto:mohumed.hamdino@gmail.com">mohumed.hamdino@gmail.com</a>
+                <span class="sep">&middot;</span> +20 155 6666 389
+                <span class="sep">&middot;</span> +966 53 845 7121
+                <span class="sep">&middot;</span> Cairo, Egypt
+                <span class="sep">&middot;</span>
+                <a href="https://www.linkedin.com/in/mohamed-hamdino-252979165/" target="_blank" rel="noopener">LinkedIn</a>
+                <span class="sep">&middot;</span>
+                <a href="https://github.com/mhamdimno" target="_blank" rel="noopener">GitHub</a>
+                <span class="sep">&middot;</span>
+                <a href="https://mhamdimno.github.io/mywebsite/" target="_blank" rel="noopener">Portfolio</a>
+            </div>
+            <div class="cv-reloc">
+                <strong>Open to relocation:</strong> Riyadh / Saudi Arabia / GCC &middot;
+                Arabic native &middot; English professional &middot; KSA client experience
+            </div>
+
+            <div class="cv-actions">
+                <a class="btn btn-about" href="cv/Mohamed-Hamdino-FDE-CV.pdf" download>Download CV (PDF)</a>
+                <a class="btn btn-about btn-ghost" href="mailto:mohumed.hamdino@gmail.com">Email me</a>
+            </div>
+
+            <div class="cv-stats">
+                <div><b>80+</b><span>apps published</span></div>
+                <div><b>9,000+</b><span>students taught</span></div>
+                <div><b>20+</b><span>native iOS apps</span></div>
+                <div><b>3</b><span>Laravel backends</span></div>
+            </div>
+
+            <div class="cv-grid">
+                <main class="cv-main">
+
+                    <section class="cv-sec">
+                        <h2>Selected FDE Project</h2>
+                        <div class="cv-project">
+                            <h3>Tawseem &mdash; AI Claims Reconciliation</h3>
+                            <div class="p-sub">Independent FDE portfolio project &middot; Saudi healthcare simulation &middot; 2026</div>
+                            <p>
+                                Built an end-to-end AI reconciliation system for a simulated Saudi hospital network:
+                                reads payer remittances (letters, tables, PDFs), matches every line to a claim,
+                                quantifies recoverable deductions, and posts only after human approval.
+                            </p>
+                            <p>
+                                <strong>Architecture:</strong> the LLM extracts language with source quotes and
+                                confidence; deterministic code computes every amount and decision; a human approval gate
+                                writes to the HIMS with a full audit trail.
+                                <strong>Result:</strong> 21 payer letters &rarr; 30 claims read, matched and classified
+                                in minutes; 100% financial correctness on the synthetic evaluation set; SAR 143,010 of
+                                potential recovery surfaced.
+                            </p>
+                            <p class="stack">
+                                <strong>Stack:</strong> Python, Flask, SQLite, pandas, pydantic-ai, DeepSeek V4.1 Flash,
+                                vanilla JavaScript, Playwright, ffmpeg.
+                                <a href="projects/tawseem/index.html">Read the case study &rarr;</a>
+                            </p>
+                        </div>
+                    </section>
+
+                    <section class="cv-sec">
+                        <h2>Selected Projects &mdash; Laravel, Automation &amp; MLOps</h2>
+                        <ul class="cv-proj-list">
+                            <li>
+                                <span class="tag">Laravel</span><b>Consulting Idea &mdash; Healthcare Consultation Platform.</b>
+                                API + admin for appointment scheduling, video calls, full chat and payments; role-based access and CI/CD.
+                            </li>
+                            <li>
+                                <span class="tag">Laravel</span><b>Shpino E-commerce &mdash; Multi-vendor Commerce Backend.</b>
+                                Catalog, cart, orders, payments, shipping and admin; REST API consumed by a Flutter storefront.
+                            </li>
+                            <li>
+                                <span class="tag">Laravel</span><b>Team Pro &mdash; Services Marketplace Backend.</b>
+                                Provider/client roles, time-slot booking, payments, notifications and admin reporting.
+                            </li>
+                            <li>
+                                <span class="tag">n8n + Node.js</span><b>AI Document Intake Automation.</b>
+                                Webhook/email trigger &rarr; PDF parsing &rarr; LLM extraction &rarr; validation &rarr;
+                                Google Sheets/CRM &rarr; Slack approval; retries, error handling and audit logging.
+                            </li>
+                            <li>
+                                <span class="tag">MLOps</span><b>LLM Evaluation Harness &mdash; Tawseem.</b>
+                                Python evaluation dataset, extraction and financial-correctness metrics,
+                                confidence/source-quote checks, and regression gates in CI.
+                            </li>
+                            <li>
+                                <span class="tag">MLOps</span><b>Model Serving &amp; Monitoring Lab.</b>
+                                Dockerized FastAPI/Flask model endpoint, CI/CD deployment, request logging,
+                                latency/error metrics, drift checks and alerting &mdash; foundational MLOps portfolio.
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="cv-sec">
+                        <h2>Experience</h2>
+
+                        <div class="cv-job">
+                            <div class="cv-job-head">
+                                <h3>LockerSuites &mdash; USA (Remote)</h3>
+                                <span class="when">Feb 2022 &ndash; Present</span>
+                            </div>
+                            <div class="where">Mobile Developer &middot; Flutter + Native iOS</div>
+                            <ul class="cv-list">
+                                <li>Build and maintain Flutter + native iOS apps for a US startup: Flutter web, QR scanner, CallKit, clean architecture; led the mobile team and shared base code.</li>
+                                <li>Own two apps from scratch (Cubit, Mason, GetX, maps) and work directly with founders in English from discovery to App Store / Google Play release, QA and post-launch.</li>
+                            </ul>
+                        </div>
+
+                        <div class="cv-job">
+                            <div class="cv-job-head">
+                                <h3>Awamer Alshabaka &mdash; Saudi Arabia</h3>
+                                <span class="when">Jul 2020 &ndash; Jul 2022</span>
+                            </div>
+                            <div class="where">iOS Developer</div>
+                            <ul class="cv-list">
+                                <li>Led iOS development for 20+ native Swift apps from scratch across e-commerce, chat and real estate; supported and enhanced 15 existing apps.</li>
+                                <li>Delivered large-scale features with MVVM, VIPER, modular architecture, unit tests, CI/CD and App Store release.</li>
+                            </ul>
+                        </div>
+
+                        <div class="cv-job">
+                            <div class="cv-job-head">
+                                <h3>Albawariq &mdash; Saudi Arabia (Remote)</h3>
+                                <span class="when">Jan 2021 &ndash; Jun 2025</span>
+                            </div>
+                            <div class="where">Flutter Developer &amp; Trainer</div>
+                            <ul class="cv-list">
+                                <li>Delivered 8+ Flutter apps across sectors, including payments, maps, background tasks and custom UI.</li>
+                                <li>Trained junior Flutter developers, reviewed code and raised team delivery quality.</li>
+                            </ul>
+                        </div>
+
+                        <div class="cv-job">
+                            <div class="cv-job-head">
+                                <h3>Freelance &mdash; Mobile, Laravel &amp; Node.js</h3>
+                                <span class="when">2018 &ndash; Present</span>
+                            </div>
+                            <div class="where">Mobile / Backend Developer &middot; Project Manager</div>
+                            <ul class="cv-list">
+                                <li>Delivered 40+ mobile apps and Laravel/Node.js backends for clients across the GCC and Egypt; handled Agile delivery, client communication and project management.</li>
+                                <li>Built REST APIs, payments, chat, maps, notifications and admin panels; integrated third-party services and led release cycles end-to-end.</li>
+                            </ul>
+                        </div>
+
+                        <div class="cv-job">
+                            <div class="cv-job-head">
+                                <h3>Bremix &mdash; Mansoura, Egypt</h3>
+                                <span class="when">Jul 2018 &ndash; Jun 2020</span>
+                            </div>
+                            <div class="where">iOS Developer</div>
+                            <ul class="cv-list">
+                                <li>Fixed production bugs and optimized performance for 4+ apps, improving stability and user experience.</li>
+                                <li>Built features with Firebase, chat, REST APIs, multipart uploads, maps, localization, notifications and responsive Auto Layout.</li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <section class="cv-sec">
+                        <h2>Selected Mobile Work</h2>
+                        <ul class="cv-list">
+                            <li>80+ apps launched across the App Store and Google Play for clients in Saudi Arabia, the US and Egypt.</li>
+                            <li>Domains: e-commerce, services and salons, real estate, education, logistics and tracking, fintech/payments, social and chat.</li>
+                        </ul>
+                    </section>
+
+                </main>
+
+                <aside class="cv-side">
+
+                    <section class="cv-sec">
+                        <h2>Core Capabilities</h2>
+                        <ul class="cv-list">
+                            <li>Forward Deployed Engineering, Solutions Engineering, Customer Engineering, Integration Engineering</li>
+                            <li>Customer discovery, technical discovery, PoC, solution architecture, implementation, customer enablement</li>
+                            <li>Legacy integration: REST APIs, SQL, CSV exports, e-mail/PDF ingestion, webhooks</li>
+                            <li>AI/LLM integration: structured extraction, prompt engineering, evaluation, guardrails, HITL</li>
+                            <li>Automation: n8n workflows, Node.js functions, API orchestration, approvals, audit logging</li>
+                            <li>Delivery: production rollout, observability, stakeholder management, Agile/Scrum, pre-sales support</li>
+                        </ul>
+                    </section>
+
+                    <section class="cv-sec">
+                        <h2>Technical Skills</h2>
+                        <ul class="cv-tags">
+                            <li>Swift / SwiftUI</li>
+                            <li>Objective-C</li>
+                            <li>Flutter / Dart</li>
+                            <li>Laravel / PHP</li>
+                            <li>Node.js</li>
+                            <li>Python / Flask</li>
+                            <li>JavaScript / TypeScript</li>
+                            <li>SQL / MySQL / SQLite</li>
+                            <li>pandas</li>
+                            <li>pydantic-ai</li>
+                            <li>LLM integration</li>
+                            <li>Prompt engineering</li>
+                            <li>Structured extraction</li>
+                            <li>Evaluation / guardrails</li>
+                            <li>Human-in-the-loop</li>
+                            <li>n8n automation</li>
+                            <li>Webhooks / APIs</li>
+                            <li>MLOps / MLflow</li>
+                            <li>Model monitoring</li>
+                            <li>AWS</li>
+                            <li>Azure</li>
+                            <li>Docker</li>
+                            <li>CI/CD</li>
+                            <li>GitHub Actions</li>
+                            <li>Fastlane</li>
+                            <li>Git</li>
+                        </ul>
+                    </section>
+
+                    <section class="cv-sec">
+                        <h2>Leadership &amp; Teaching</h2>
+                        <ul class="cv-list">
+                            <li><strong>Udemy Instructor</strong> &mdash; 9,000+ students; created and delivered mobile development courses.</li>
+                            <li><strong>Tech Lead &amp; Project Manager</strong> &mdash; led mobile teams through complex projects, owning delivery quality and timelines.</li>
+                            <li><strong>Technical trainer</strong> &mdash; mentored developers and ran hands-on training.</li>
+                        </ul>
+                    </section>
+
+                    <section class="cv-sec">
+                        <h2>Education</h2>
+                        <ul class="cv-facts">
+                            <li><span><b>BSc, Electrical Engineering</b><br>Electrical &amp; Communication</span><span>2013&ndash;2018</span></li>
+                            <li><span><b>Mansoura University</b><br>Mansoura, Egypt</span><span></span></li>
+                        </ul>
+                    </section>
+
+                    <section class="cv-sec">
+                        <h2>Languages</h2>
+                        <ul class="cv-facts">
+                            <li><b>Arabic</b><span>Native</span></li>
+                            <li><b>English</b><span>Professional</span></li>
+                        </ul>
+                    </section>
+
+                </aside>
+            </div>
+
+            <div class="cv-foot">
+                Open to forward-deployed, solutions, integration and AI engineering roles in Saudi Arabia and the GCC.
+                Portfolio and case study: <a href="projects/tawseem/index.html">Tawseem</a> &middot;
+                <a href="mailto:mohumed.hamdino@gmail.com">mohumed.hamdino@gmail.com</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- Main Content Ends -->
+
+<!-- Template JS Files -->
+<script src="js/jquery-3.5.0.min.js"></script>
+<script src="js/styleswitcher.js"></script>
+<script src="js/preloader.min.js"></script>
+<script src="js/fm.revealator.jquery.min.js"></script>
+<script src="js/imagesloaded.pkgd.min.js"></script>
+<script src="js/masonry.pkgd.min.js"></script>
+<script src="js/classie.js"></script>
+<script src="js/cbpGridGallery.js"></script>
+<script src="js/jquery.hoverdir.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.js"></script>
+<script src="js/custom.js"></script>
+
+</body>
+
+</html>
