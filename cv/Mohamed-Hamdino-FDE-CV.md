@@ -79,14 +79,16 @@ Built an end-to-end AI reconciliation system for a simulated Saudi hospital netw
 
 ## Technical Skills
 
-- **FDE & Delivery:** Forward Deployed Engineering, Solutions Engineering, Customer Engineering, Integration Engineering, Technical Discovery, Customer Discovery, Proof of Concept (PoC), Solution Architecture, Implementation, Customer Enablement, Stakeholder Management, Pre-Sales Support, Agile, Scrum.
-- **Languages:** Swift, Objective-C, Dart, PHP, Python, JavaScript, TypeScript, Node.js, SQL, Bash.
+- **FDE & Delivery:** Forward Deployed Engineering, Solutions Engineering, Customer Engineering, Integration Engineering, Technical Discovery, Customer Discovery, Proof of Concept (PoC), Solution Architecture, Implementation, Production Rollout, Customer Enablement, Stakeholder Management, Executive Communication, Pre-Sales Support, Agile, Scrum.
+- **Agentic AI & LLM:** LLMs, prompt engineering, RAG, embeddings, vector search, vector databases (pgvector, Chroma, Pinecone), structured outputs, tool/function calling, AI agents, multi-agent orchestration, ReAct, Plan-and-Execute, agent state & memory, LangChain, LangGraph, LlamaIndex, CrewAI, Google ADK, OpenAI Agents SDK, MCP (Model Context Protocol), model integration, guardrails, AI evaluation, AI observability.
+- **AI Dev Tools:** Cursor, Claude Code, Codex, GitHub Copilot, Vertex AI, OpenAI / Claude / Gemini APIs.
+- **Languages:** Python, TypeScript, JavaScript, SQL, Swift, Objective-C, Dart, PHP, Bash; Java & Go (working knowledge).
+- **Backend & APIs:** FastAPI, Flask, Pydantic, Node.js, Laravel, REST APIs, WebSockets, Webhooks, authentication, retries, rate limits, data pipelines, MySQL, SQLite, PostgreSQL, payments (Stripe, Apple Pay, Google Pay), PDF/e-mail parsing, admin panels.
 - **Mobile:** iOS, SwiftUI, UIKit, Flutter, Bloc, Cubit, GetX, Provider, Riverpod, Clean Architecture, MVVM, VIPER, TDD, Fastlane, Codemagic, GitHub Actions, Flutter Web, QR scanning, CallKit, maps, in-app purchases.
-- **Backend & APIs:** Laravel, Node.js, Flask, REST APIs, Webhooks, MySQL, SQLite, authentication, role-based access, payments (Stripe, Apple Pay, Google Pay), PDF/e-mail parsing, admin panels.
 - **Automation:** n8n, Node.js functions, cron, webhooks, Google Sheets, Slack, email automation, workflow orchestration, human approval, retries, audit logging.
-- **AI & MLOps:** LLM integration, OpenAI-compatible APIs, prompt engineering, structured extraction, evaluation harnesses, guardrails, human-in-the-loop, model monitoring, MLflow, Docker, CI/CD, observability.
-- **Cloud & DevOps:** AWS, Azure, Docker, CI/CD, Git, GitHub Actions, Linux, logging, monitoring, cost optimization.
-- **Data:** SQL, MySQL, SQLite, pandas, ETL, data validation, CSV/PDF ingestion, dashboards, reporting.
+- **Data & MLOps:** SQL, PostgreSQL, pandas, ETL, data validation, data quality, Snowflake, Databricks, Palantir Foundry, MLflow, model monitoring, drift checks, Docker, CI/CD, observability, cost optimization.
+- **Cloud & DevOps:** AWS, Azure, GCP, Vertex AI, Docker, Kubernetes, Linux, Git, GitHub Actions, CI/CD, logging, monitoring.
+- **Domain:** healthcare, finance, telecom, government, enterprise data platforms.
 
 ## Leadership & Teaching
 

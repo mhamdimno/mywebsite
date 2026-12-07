@@ -242,6 +242,13 @@
             font: 600 11.5px/1.2 'Open Sans', sans-serif;
             color: #3c485c;
         }
+        .cv-skillgroups p {
+            margin: 0 0 9px;
+            font: 400 12.4px/1.6 'Open Sans', sans-serif;
+            color: #2c3648;
+        }
+        .cv-skillgroups p:last-child { margin-bottom: 0; }
+        .cv-skillgroups strong { color: var(--cv-ink); }
         .cv-facts {
             margin: 0;
             padding: 0;
@@ -568,7 +575,8 @@
                             <li>Forward Deployed Engineering, Solutions Engineering, Customer Engineering, Integration Engineering</li>
                             <li>Customer discovery, technical discovery, PoC, solution architecture, implementation, customer enablement</li>
                             <li>Legacy integration: REST APIs, SQL, CSV exports, e-mail/PDF ingestion, webhooks</li>
-                            <li>AI/LLM integration: structured extraction, prompt engineering, evaluation, guardrails, HITL</li>
+                            <li>AI/LLM integration: RAG, agents, tool calling, prompt engineering, evaluation, guardrails, HITL</li>
+                            <li>Agentic AI: multi-agent orchestration, LangChain/LangGraph, Google ADK, MCP, AI evaluation &amp; observability</li>
                             <li>Automation: n8n workflows, Node.js functions, API orchestration, approvals, audit logging</li>
                             <li>Delivery: production rollout, observability, stakeholder management, Agile/Scrum, pre-sales support</li>
                         </ul>
@@ -576,34 +584,16 @@
 
                     <section class="cv-sec">
                         <h2>Technical Skills</h2>
-                        <ul class="cv-tags">
-                            <li>Swift / SwiftUI</li>
-                            <li>Objective-C</li>
-                            <li>Flutter / Dart</li>
-                            <li>Laravel / PHP</li>
-                            <li>Node.js</li>
-                            <li>Python / Flask</li>
-                            <li>JavaScript / TypeScript</li>
-                            <li>SQL / MySQL / SQLite</li>
-                            <li>pandas</li>
-                            <li>pydantic-ai</li>
-                            <li>LLM integration</li>
-                            <li>Prompt engineering</li>
-                            <li>Structured extraction</li>
-                            <li>Evaluation / guardrails</li>
-                            <li>Human-in-the-loop</li>
-                            <li>n8n automation</li>
-                            <li>Webhooks / APIs</li>
-                            <li>MLOps / MLflow</li>
-                            <li>Model monitoring</li>
-                            <li>AWS</li>
-                            <li>Azure</li>
-                            <li>Docker</li>
-                            <li>CI/CD</li>
-                            <li>GitHub Actions</li>
-                            <li>Fastlane</li>
-                            <li>Git</li>
-                        </ul>
+                        <div class="cv-skillgroups">
+                            <p><strong>Agentic AI &amp; LLM:</strong> LLMs, prompt engineering, RAG, embeddings, vector search, vector databases (pgvector, Chroma, Pinecone), structured outputs, tool/function calling, AI agents, multi-agent orchestration, ReAct, Plan-and-Execute, agent state &amp; memory, LangChain, LangGraph, LlamaIndex, CrewAI, Google ADK, OpenAI Agents SDK, MCP (Model Context Protocol), model integration, guardrails, AI evaluation, AI observability.</p>
+                            <p><strong>AI Dev Tools:</strong> Cursor, Claude Code, Codex, GitHub Copilot, Vertex AI, OpenAI / Claude / Gemini APIs.</p>
+                            <p><strong>Languages:</strong> Python, TypeScript, JavaScript, SQL, Swift, Objective-C, Dart, PHP, Bash; Java &amp; Go (working knowledge).</p>
+                            <p><strong>Backend &amp; APIs:</strong> FastAPI, Flask, Pydantic, Node.js, Laravel, REST APIs, WebSockets, Webhooks, authentication, retries, rate limits, data pipelines, MySQL, SQLite, PostgreSQL, payments, PDF/e-mail parsing.</p>
+                            <p><strong>Mobile:</strong> iOS, SwiftUI, UIKit, Flutter, Bloc, Cubit, GetX, Provider, Riverpod, Clean Architecture, MVVM, VIPER, TDD, Fastlane, Codemagic, Flutter Web, QR scanning, CallKit, maps, in-app purchases.</p>
+                            <p><strong>Automation:</strong> n8n, Node.js functions, cron, webhooks, Google Sheets, Slack, email automation, workflow orchestration, human approval, retries, audit logging.</p>
+                            <p><strong>Data &amp; MLOps:</strong> SQL, PostgreSQL, pandas, ETL, data validation, data quality, Snowflake, Databricks, Palantir Foundry, MLflow, model monitoring, drift checks, Docker, CI/CD, observability.</p>
+                            <p><strong>Cloud &amp; DevOps:</strong> AWS, Azure, GCP, Vertex AI, Docker, Kubernetes, Linux, Git, GitHub Actions, CI/CD, logging, monitoring.</p>
+                        </div>
                     </section>
 
                     <section class="cv-sec">
