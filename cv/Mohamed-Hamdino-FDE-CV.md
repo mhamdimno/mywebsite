@@ -36,6 +36,18 @@ Built an end-to-end AI reconciliation system for a simulated Saudi hospital netw
 **Stack:** Python, Flask, SQLite, pandas, pydantic-ai, DeepSeek V4.1 Flash, vanilla JavaScript, Playwright, ffmpeg.
 **Case study:** [mhamdimno.github.io/mywebsite/projects/tawseem/](https://mhamdimno.github.io/mywebsite/projects/tawseem/)
 
+### Najm Cold Chain — Agentic Operations Copilot
+
+*Independent FDE portfolio project · Saudi cold-chain simulation · 2026*
+
+Built an agentic operations copilot on top of a legacy SQL Server for a simulated Saudi refrigerated-logistics operator — without rewriting the legacy system. A sanitized read-only view and a least-privilege login expose only what the agent needs; SOPs are embedded in Qdrant; a LangGraph agent composes three live tools (SQL telemetry, weather API, policy search) and cites the policy it uses.
+
+**Architecture:** the LLM chooses and chains tools and writes prose; the data comes from the database and the SOP. Deterministic access control keeps the model inside a read-only view, and every tool call and answer is audited.
+**Result:** 32,065 synthetic shipments exposed safely; grounded, cited answers; correct escalation and honest "no rule found" behaviour.
+
+**Stack:** Python, LangGraph, LangChain, Qdrant, Microsoft SQL Server, Streamlit, DeepSeek V4.1 Flash, Docker, GitHub Actions.
+**Case study:** [mhamdimno.github.io/mywebsite/projects/najm-cold-chain/](https://mhamdimno.github.io/mywebsite/projects/najm-cold-chain/)
+
 ## Selected Projects — Laravel, Automation & MLOps
 
 - **Laravel — Consulting Idea (Healthcare Consultation Platform).** API + admin for appointment scheduling, video calls, full chat and payments; role-based access and CI/CD.

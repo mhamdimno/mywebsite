@@ -435,7 +435,7 @@
                 <main class="cv-main">
 
                     <section class="cv-sec">
-                        <h2>Selected FDE Project</h2>
+                        <h2>Selected FDE Projects</h2>
                         <div class="cv-project">
                             <h3>Tawseem &mdash; AI Claims Reconciliation</h3>
                             <div class="p-sub">Independent FDE portfolio project &middot; Saudi healthcare simulation &middot; 2026</div>
@@ -456,6 +456,28 @@
                                 <strong>Stack:</strong> Python, Flask, SQLite, pandas, pydantic-ai, DeepSeek V4.1 Flash,
                                 vanilla JavaScript, Playwright, ffmpeg.
                                 <a href="projects/tawseem/index.html">Read the case study &rarr;</a>
+                            </p>
+                        </div>
+
+                        <div class="cv-project">
+                            <h3>Najm Cold Chain &mdash; Agentic Operations Copilot</h3>
+                            <div class="p-sub">Independent FDE portfolio project &middot; Saudi cold-chain simulation &middot; 2026</div>
+                            <p>
+                                Built an agentic operations copilot on top of a legacy SQL Server for a simulated Saudi
+                                refrigerated-logistics operator &mdash; without rewriting the legacy system: a sanitized
+                                read-only view, least-privilege data access, SOP retrieval, and a tool-using AI agent.
+                            </p>
+                            <p>
+                                <strong>Architecture:</strong> a LangGraph agent with three live tools (SQL telemetry,
+                                weather API, Qdrant SOP search) grounded in policy; deterministic access control keeps
+                                the model inside a read-only view; every tool call and answer is audited.
+                                <strong>Result:</strong> 32,065 synthetic shipments exposed safely; grounded, cited
+                                answers; correct escalation and honest "no rule found" behaviour.
+                            </p>
+                            <p class="stack">
+                                <strong>Stack:</strong> Python, LangGraph, LangChain, Qdrant, Microsoft SQL Server,
+                                Streamlit, DeepSeek V4.1 Flash, Docker, GitHub Actions.
+                                <a href="projects/najm-cold-chain/index.html">Read the case study &rarr;</a>
                             </p>
                         </div>
                     </section>
@@ -626,7 +648,8 @@
 
             <div class="cv-foot">
                 Open to forward-deployed, solutions, integration and AI engineering roles in Saudi Arabia and the GCC.
-                Portfolio and case study: <a href="projects/tawseem/index.html">Tawseem</a> &middot;
+                Portfolio and case studies: <a href="projects/tawseem/index.html">Tawseem</a> &middot;
+                <a href="projects/najm-cold-chain/index.html">Najm Cold Chain</a> &middot;
                 <a href="mailto:mohumed.hamdino@gmail.com">mohumed.hamdino@gmail.com</a>
             </div>
 

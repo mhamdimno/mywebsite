@@ -125,7 +125,7 @@
 </section>
 
 <section class="section">
-  <h2>Selected FDE Project</h2>
+  <h2>Selected FDE Projects</h2>
   <div class="project">
     <h3>Tawseem &mdash; AI Claims Reconciliation</h3>
     <div class="p-sub">Independent FDE portfolio project &middot; Saudi healthcare simulation &middot; 2026</div>
@@ -143,6 +143,26 @@
     <p class="stack">
       <strong>Stack:</strong> Python, Flask, SQLite, pandas, pydantic-ai, DeepSeek V4.1 Flash, vanilla JavaScript,
       Playwright, ffmpeg. &nbsp;<strong>Case study:</strong> mhamdimno.github.io/mywebsite/projects/tawseem/
+    </p>
+  </div>
+
+  <div class="project">
+    <h3>Najm Cold Chain &mdash; Agentic Operations Copilot</h3>
+    <div class="p-sub">Independent FDE portfolio project &middot; Saudi cold-chain simulation &middot; 2026</div>
+    <p>
+      Built an agentic operations copilot on top of a legacy SQL Server for a simulated Saudi refrigerated-logistics
+      operator, without rewriting the legacy system: a sanitized read-only view, least-privilege access, SOP
+      retrieval and a tool-using AI agent.
+    </p>
+    <p>
+      <strong>Architecture:</strong> a LangGraph agent with three live tools (SQL telemetry, weather API, Qdrant SOP
+      search) grounded in policy; deterministic access control keeps the model inside a read-only view; every tool
+      call and answer is audited. <strong>Result:</strong> 32,065 synthetic shipments exposed safely, with grounded,
+      cited answers and correct escalation behaviour.
+    </p>
+    <p class="stack">
+      <strong>Stack:</strong> Python, LangGraph, LangChain, Qdrant, Microsoft SQL Server, Streamlit, DeepSeek V4.1
+      Flash, Docker, GitHub Actions. &nbsp;<strong>Case study:</strong> mhamdimno.github.io/mywebsite/projects/najm-cold-chain/
     </p>
   </div>
 </section>
@@ -285,7 +305,9 @@
 </div>
 
 <p class="note">
-  Portfolio and case study: <a href="https://mhamdimno.github.io/mywebsite/">mhamdimno.github.io/mywebsite</a> &middot;
+  Portfolio and case studies: <a href="https://mhamdimno.github.io/mywebsite/">mhamdimno.github.io/mywebsite</a> &middot;
+  <a href="https://mhamdimno.github.io/mywebsite/projects/tawseem/">Tawseem</a> &middot;
+  <a href="https://mhamdimno.github.io/mywebsite/projects/najm-cold-chain/">Najm Cold Chain</a> &middot;
   Code: <a href="https://github.com/mhamdimno">github.com/mhamdimno</a> &middot;
   Open to forward-deployed, solutions, integration and AI engineering roles in Saudi Arabia and the GCC.
 </p>
