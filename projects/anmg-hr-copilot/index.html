@@ -128,6 +128,17 @@
                         decision trace is shown in the UI and stored for audit.
                     </p>
 
+                    <h3>Architecture</h3>
+                    <img src="../../img/projects/anmg-hr-copilot-architecture.png" class="img-fluid" alt="ANMG HR Policy Copilot system architecture: web UI, FastAPI, input guard, LangGraph agent with Qdrant retrieval and Tavily fallback, output guard and SQLite audit">
+                    <p class="open-sans-font mt-2">
+                        <small>
+                            Request path: web UI &rarr; FastAPI &rarr; input guard &rarr; LangGraph agent (private
+                            Qdrant retrieval, evidence grading, Tavily fallback) &rarr; output guard &rarr; audited
+                            answer. Ingestion scans documents before indexing, and the evaluation harness runs
+                            guardrail and live agent cases.
+                        </small>
+                    </p>
+
                     <h3>Security and leak prevention</h3>
                     <p>
                         The part I care most about in enterprise HR: sensitive data must not leak. A dependency-free
