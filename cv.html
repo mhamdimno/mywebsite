@@ -480,6 +480,30 @@
                                 <a href="projects/najm-cold-chain/index.html">Read the case study &rarr;</a>
                             </p>
                         </div>
+
+                        <div class="cv-project">
+                            <h3>ANMG HR Policy Copilot &mdash; Agentic RAG for a Saudi Hospital Network</h3>
+                            <div class="p-sub">Independent FDE portfolio project &middot; Saudi healthcare HR simulation &middot; 2026</div>
+                            <p>
+                                Built an end-to-end Agentic RAG copilot for the HR function of a simulated
+                                three-branch Saudi hospital network: routes employee questions, retrieves from a
+                                private Qdrant knowledge base of Saudi HR policy (leave, Eid and public holidays,
+                                GOSI, end-of-service benefits, Iqama, Nitaqat, PDPL), grades its own evidence, and
+                                falls back to web search only when internal knowledge is weak.
+                            </p>
+                            <p>
+                                <strong>Security:</strong> a dependency-free guardrail layer blocks prompt injection
+                                and secret extraction, redacts PII/secrets before data reaches a third-party LLM,
+                                screens documents at ingestion, blocks system-prompt leakage, and audits every
+                                decision. <strong>Result:</strong> 14/14 synthetic evaluation cases with zero PII
+                                leaks, plus an 8/8 guardrail test suite.
+                            </p>
+                            <p class="stack">
+                                <strong>Stack:</strong> Python, LangGraph, FastAPI, Qdrant, Groq (gpt-oss-20b),
+                                HuggingFace all-MiniLM-L6-v2, Tavily, SQLite, Docker.
+                                <a href="projects/anmg-hr-copilot/index.html">Read the case study &rarr;</a>
+                            </p>
+                        </div>
                     </section>
 
                     <section class="cv-sec">
