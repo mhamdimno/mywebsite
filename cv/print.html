@@ -165,6 +165,47 @@
       Flash, Docker, GitHub Actions. &nbsp;<strong>Case study:</strong> mhamdimno.github.io/mywebsite/projects/najm-cold-chain/
     </p>
   </div>
+
+  <div class="project">
+    <h3>ANMG HR Policy Copilot &mdash; Agentic RAG for a Saudi Hospital Network</h3>
+    <div class="p-sub">Independent FDE portfolio project &middot; Saudi healthcare HR simulation &middot; 2026</div>
+    <p>
+      Built an Agentic RAG copilot for the HR function of a simulated three-branch Saudi hospital network: routes
+      employee questions, retrieves from a private Qdrant knowledge base of Saudi HR policy (leave, Eid and public
+      holidays, GOSI, end-of-service benefits, Iqama, Nitaqat, PDPL), grades its own evidence, and falls back to web
+      search only when internal knowledge is weak.
+    </p>
+    <p>
+      <strong>Security:</strong> a dependency-free guardrail layer blocks prompt injection and secret extraction,
+      redacts PII before it reaches a third-party LLM, screens documents at ingestion and audits every decision.
+      <strong>Result:</strong> 14/14 synthetic evaluation cases with zero PII leaks, plus an 8/8 guardrail test suite.
+    </p>
+    <p class="stack">
+      <strong>Stack:</strong> Python, LangGraph, FastAPI, Qdrant, Groq (gpt-oss-20b), HuggingFace all-MiniLM-L6-v2,
+      Tavily, SQLite, Docker. &nbsp;<strong>Case study:</strong> mhamdimno.github.io/mywebsite/projects/anmg-hr-copilot/
+    </p>
+  </div>
+
+  <div class="project">
+    <h3>Ridha &mdash; AI Customer Support</h3>
+    <div class="p-sub">Independent FDE portfolio project &middot; Saudi retail simulation &middot; 2026</div>
+    <p>
+      Built an AI customer-support console for a simulated Saudi online store: a LangGraph multi-agent workflow
+      answers order, policy and refund requests grounded in the company's own data, with a human approval gate
+      before any refund is posted.
+    </p>
+    <p>
+      <strong>Architecture:</strong> a supervisor routes each message to an order (PostgreSQL), policy (Qdrant
+      retrieval) or refund agent; deterministic guardrails block prompt injection; DeepSeek V4.1 Flash drafts
+      replies; refunds interrupt the graph for human approval and every write is audited.
+      <strong>Result:</strong> grounded, cited answers in SAR with 15% VAT; refunds never move without a human;
+      no-cloud RAG via local embeddings.
+    </p>
+    <p class="stack">
+      <strong>Stack:</strong> Python, FastAPI, LangGraph, PostgreSQL, Qdrant (FastEmbed), DeepSeek V4.1 Flash,
+      NeMo Guardrails, Docker. &nbsp;<strong>Case study:</strong> mhamdimno.github.io/mywebsite/projects/ridha-nakhla/
+    </p>
+  </div>
 </section>
 
 <section class="section">
@@ -308,6 +349,8 @@
   Portfolio and case studies: <a href="https://mhamdimno.github.io/mywebsite/">mhamdimno.github.io/mywebsite</a> &middot;
   <a href="https://mhamdimno.github.io/mywebsite/projects/tawseem/">Tawseem</a> &middot;
   <a href="https://mhamdimno.github.io/mywebsite/projects/najm-cold-chain/">Najm Cold Chain</a> &middot;
+  <a href="https://mhamdimno.github.io/mywebsite/projects/anmg-hr-copilot/">ANMG HR Copilot</a> &middot;
+  <a href="https://mhamdimno.github.io/mywebsite/projects/ridha-nakhla/">Ridha</a> &middot;
   Code: <a href="https://github.com/mhamdimno">github.com/mhamdimno</a> &middot;
   Open to forward-deployed, solutions, integration and AI engineering roles in Saudi Arabia and the GCC.
 </p>

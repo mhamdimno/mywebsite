@@ -48,6 +48,30 @@ Built an agentic operations copilot on top of a legacy SQL Server for a simulate
 **Stack:** Python, LangGraph, LangChain, Qdrant, Microsoft SQL Server, Streamlit, DeepSeek V4.1 Flash, Docker, GitHub Actions.
 **Case study:** [mhamdimno.github.io/mywebsite/projects/najm-cold-chain/](https://mhamdimno.github.io/mywebsite/projects/najm-cold-chain/)
 
+### ANMG HR Policy Copilot — Agentic RAG for a Saudi Hospital Network
+
+*Independent FDE portfolio project · Saudi healthcare HR simulation · 2026*
+
+Built an Agentic RAG copilot for the HR function of a simulated three-branch Saudi hospital network: routes employee questions, retrieves from a private Qdrant knowledge base of Saudi HR policy (leave, Eid and public holidays, GOSI, end-of-service benefits, Iqama, Nitaqat, PDPL), grades its own evidence, and falls back to web search only when internal knowledge is weak.
+
+**Security:** a dependency-free guardrail layer blocks prompt injection and secret extraction, redacts PII before it reaches a third-party LLM, screens documents at ingestion and audits every decision.
+**Result:** 14/14 synthetic evaluation cases with zero PII leaks, plus an 8/8 guardrail test suite.
+
+**Stack:** Python, LangGraph, FastAPI, Qdrant, Groq (gpt-oss-20b), HuggingFace all-MiniLM-L6-v2, Tavily, SQLite, Docker.
+**Case study:** [mhamdimno.github.io/mywebsite/projects/anmg-hr-copilot/](https://mhamdimno.github.io/mywebsite/projects/anmg-hr-copilot/)
+
+### Ridha — AI Customer Support
+
+*Independent FDE portfolio project · Saudi retail simulation · 2026*
+
+Built an AI customer-support console for a simulated Saudi online store: a LangGraph multi-agent workflow answers order, policy and refund requests grounded in the company's own data, with a human approval gate before any refund is posted.
+
+**Architecture:** a supervisor routes each message to an order (PostgreSQL), policy (Qdrant retrieval) or refund agent; deterministic guardrails block prompt injection; DeepSeek V4.1 Flash drafts replies; refunds interrupt the graph for human approval and every write is audited.
+**Result:** grounded, cited answers in SAR with 15% VAT; refunds never move without a human; no-cloud RAG via local embeddings.
+
+**Stack:** Python, FastAPI, LangGraph, PostgreSQL, Qdrant (FastEmbed), DeepSeek V4.1 Flash, NeMo Guardrails, Docker.
+**Case study:** [mhamdimno.github.io/mywebsite/projects/ridha-nakhla/](https://mhamdimno.github.io/mywebsite/projects/ridha-nakhla/)
+
 ## Selected Projects — Laravel, Automation & MLOps
 
 - **Laravel — Consulting Idea (Healthcare Consultation Platform).** API + admin for appointment scheduling, video calls, full chat and payments; role-based access and CI/CD.
