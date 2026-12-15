@@ -504,6 +504,29 @@
                                 <a href="projects/anmg-hr-copilot/index.html">Read the case study &rarr;</a>
                             </p>
                         </div>
+
+                        <div class="cv-project">
+                            <h3>Ridha &mdash; AI Customer Support</h3>
+                            <div class="p-sub">Independent FDE portfolio project &middot; Saudi retail simulation &middot; 2026</div>
+                            <p>
+                                Built an AI customer-support console for a simulated Saudi online store: a LangGraph
+                                multi-agent workflow answers order, policy and refund requests grounded in the
+                                company's own data, with a human approval gate before any refund is posted.
+                            </p>
+                            <p>
+                                <strong>Architecture:</strong> a supervisor routes each message to an order
+                                (PostgreSQL), policy (Qdrant retrieval) or refund agent; deterministic guardrails block
+                                prompt-injection; DeepSeek V4.1 Flash drafts replies; refunds <em>interrupt</em> the graph
+                                for human approval and every write is audited.
+                                <strong>Result:</strong> grounded, cited answers in SAR with 15% VAT; refunds never move
+                                without a human; no-cloud RAG via local embeddings.
+                            </p>
+                            <p class="stack">
+                                <strong>Stack:</strong> Python, FastAPI, LangGraph, PostgreSQL, Qdrant (FastEmbed),
+                                DeepSeek V4.1 Flash, NeMo Guardrails, Docker.
+                                <a href="projects/ridha-nakhla/index.html">Read the case study &rarr;</a>
+                            </p>
+                        </div>
                     </section>
 
                     <section class="cv-sec">

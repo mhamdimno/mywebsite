@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Portfolio | Ridha — AI Customer Support</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ridha — an AI customer-support console for Nakhla Retail, a fictional Saudi online store. LangGraph multi-agent workflow, DeepSeek, Qdrant RAG, and a human approval gate.">
+
+    <!-- Template Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Poppins:400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,400i,600,600i,700" rel="stylesheet">
+
+    <!-- Template CSS Files -->
+    <link href="../../css/bootstrap.min.css" rel="stylesheet">
+    <link href="../../css/preloader.min.css" rel="stylesheet">
+    <link href="../../css/circle.css" rel="stylesheet">
+    <link href="../../css/font-awesome.min.css" rel="stylesheet">
+    <link href="../../css/fm.revealator.jquery.min.css" rel="stylesheet">
+    <link href="../../css/style.css" rel="stylesheet">
+
+    <!-- Modernizr JS File -->
+    <script src="../../js/modernizr.custom.js"></script>
+</head>
+
+<body class="blog-post light">
+<!-- Header Starts -->
+<header class="header" id="navbar-collapse-toggle">
+    <ul class="icon-menu d-none d-lg-block revealator-slideup revealator-once revealator-delay1">
+        <li class="icon-box"><i class="fa fa-home"></i><a href="../../index.html"><h2>Home</h2></a></li>
+        <li class="icon-box"><i class="fa fa-user"></i><a href="../../about.html"><h2>About</h2></a></li>
+        <li class="icon-box"><i class="fa fa-briefcase"></i><a href="../../portfolioIOS.html"><h2>IOS</h2></a></li>
+        <li class="icon-box"><i class="fa fa-briefcase"></i><a href="../../portfolioFlutter.html"><h2>Flutter</h2></a></li>
+        <li class="icon-box"><i class="fa fa-briefcase"></i><a href="../../portfolioLaravel.html"><h2>Laravel</h2></a></li>
+        <li class="icon-box active"><i class="fa fa-code"></i><a href="../../portfolioFDE.html"><h2>FDE</h2></a></li>
+        <li class="icon-box"><i class="fa fa-file-text-o"></i><a href="../../cv.html"><h2>CV</h2></a></li>
+        <li class="icon-box"><i class="fa fa-envelope-open"></i><a href="../../contact.html"><h2>Contact</h2></a></li>
+    </ul>
+    <nav role="navigation" class="d-block d-lg-none">
+        <div id="menuToggle">
+            <input type="checkbox" />
+            <span></span><span></span><span></span>
+            <ul class="list-unstyled" id="menu">
+                <li><a href="../../index.html"><i class="fa fa-home"></i><span>Home</span></a></li>
+                <li><a href="../../about.html"><i class="fa fa-user"></i><span>About</span></a></li>
+                <li><a href="../../portfolioIOS.html"><i class="fa fa-folder-open"></i><span>IOS</span></a></li>
+                <li><a href="../../portfolioFlutter.html"><i class="fa fa-folder-open"></i><span>Flutter</span></a></li>
+                <li><a href="../../portfolioLaravel.html"><i class="fa fa-folder-open"></i><span>Laravel</span></a></li>
+                <li class="active"><a href="../../portfolioFDE.html"><i class="fa fa-folder-open"></i><span>FDE</span></a></li>
+                <li><a href="../../cv.html"><i class="fa fa-file-text-o"></i><span>CV</span></a></li>
+                <li><a href="../../contact.html"><i class="fa fa-envelope-open"></i><span>Contact</span></a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+<!-- Header Ends -->
+
+<!-- Page Title Starts -->
+<section class="title-section text-left text-sm-center revealator-slideup revealator-once revealator-delay1">
+    <h1><span>Ridha</span></h1>
+    <span class="title-bg">Portfolio</span>
+</section>
+<!-- Page Title Ends -->
+
+<!-- Main Content Starts -->
+<section class="main-content revealator-slideup revealator-once revealator-delay1">
+    <div class="container">
+        <div class="row">
+            <article class="col-12">
+                <div class="meta open-sans-font">
+                    <span class="date"><i class="fa fa-calendar"></i> 2026</span>
+                    <span><i class="fa fa-tag"></i> FDE case study &middot; Saudi retail</span>
+                    <span><i class="fa fa-flask"></i> Synthetic data only</span>
+                </div>
+
+                <h1 class="text-uppercase text-capitalize">Ridha — AI Customer Support for Nakhla Retail</h1>
+
+                <video class="img-fluid" controls muted loop playsinline poster="../../img/projects/ridha-nakhla.jpg">
+                    <source src="demo-promo.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p class="open-sans-font mt-2">
+                    <small>
+                        Short walkthrough: order lookup &rarr; grounded policy answers &rarr; refund paused for human
+                        approval &rarr; audited update. <a href="demo-promo.mp4">Download MP4</a>.
+                    </small>
+                </p>
+
+                <div class="blog-excerpt open-sans-font pb-5">
+                    <p>
+                        <em>
+                            An independent Forward Deployed Engineering portfolio project. Nakhla Retail (نخلة) is a
+                            fictional Saudi online store and every customer, order, refund and policy is synthetic. The
+                            multi-agent workflow, retrieval, approval gate and audit trail genuinely run.
+                        </em>
+                    </p>
+
+                    <h3>The problem</h3>
+                    <p>
+                        A growing Saudi retailer handles thousands of support messages a month — order status, returns,
+                        delivery delays, refunds. Most of it is repetitive, but the refunds touch money, so they cannot be
+                        fully automated, and a naive chatbot that invents order details or refunds on its own is worse than
+                        no chatbot. The real task is an assistant that is <strong>accurate, grounded in the company's own
+                        data, and safe around money and privacy</strong> — while still answering fast in Arabic and English.
+                    </p>
+
+                    <h3>What I built</h3>
+                    <ul>
+                        <li><strong>Ridha</strong>, an AI support console for Nakhla Retail: chat, an agent execution trace, and a human approval panel in one FastAPI app.</li>
+                        <li>A <strong>LangGraph multi-agent workflow</strong> — a supervisor routes each message to an order, policy, or refund agent, then an answer agent drafts the reply.</li>
+                        <li><strong>Grounded retrieval</strong> over the store's policies in Qdrant (local embeddings) with a PostgreSQL keyword fallback, so answers cite real policy.</li>
+                        <li>A <strong>human-in-the-loop approval gate</strong> for refunds: the workflow pauses (<em>interrupt</em>), a reviewer approves or rejects, and only then is the order record updated — with an audit trail.</li>
+                        <li>Deterministic <strong>guardrails</strong> that block prompt-injection and secret exfiltration before the model runs.</li>
+                    </ul>
+
+                    <h3>How it works</h3>
+                    <ol>
+                        <li><strong>Guard:</strong> deterministic rules (plus best-effort NeMo input rails) block unsafe instructions and secret requests.</li>
+                        <li><strong>Supervisor:</strong> extracts explicit customer facts and classifies the request, routing to the right agent.</li>
+                        <li><strong>Order / Policy:</strong> the order agent reads orders and delivery status from PostgreSQL; the policy agent retrieves the relevant store policy from Qdrant.</li>
+                        <li><strong>Refund:</strong> records a refund request and pauses the graph for human approval — nothing is written automatically.</li>
+                        <li><strong>Answer:</strong> DeepSeek V4.1 Flash composes a concise reply grounded in the retrieved context (SAR, 15% VAT).</li>
+                    </ol>
+
+                    <img src="architecture.png" class="img-fluid mt-3 mb-3" alt="Ridha architecture: guard, supervisor, order/policy/refund agents, answer agent, PostgreSQL and Qdrant, human approval gate.">
+
+                    <h3>What makes it a good FDE fit</h3>
+                    <ul>
+                        <li><strong>Split the brain from the money:</strong> the LLM reads and drafts; order lookups and policy retrieval are deterministic; a human approves every refund. Results stay testable and auditable.</li>
+                        <li><strong>Integrate with what exists:</strong> PostgreSQL for orders/events/checkpoints and Qdrant for policy/memory — the assistant fits around the company's data instead of replacing it.</li>
+                        <li><strong>No-cloud RAG:</strong> local FastEmbed embeddings mean retrieval works without a paid vector API.</li>
+                        <li><strong>Pluggable model layer:</strong> Bedrock, OpenAI, or any OpenAI-compatible endpoint (here DeepSeek via TokenHarbor) selected by one env var.</li>
+                    </ul>
+
+                    <h3>Stack</h3>
+                    <p>
+                        Python &middot; FastAPI &middot; LangGraph &middot; PostgreSQL &middot; Qdrant (FastEmbed) &middot;
+                        DeepSeek V4.1 Flash (TokenHarbor) &middot; NeMo Guardrails &middot; Jinja &middot; Docker.
+                    </p>
+
+                    <h3>Engagement note</h3>
+                    <p>
+                        This is a demonstration project, not client work or a production deployment. It shows how I
+                        approach an FDE engagement: understand the workflow, integrate with the systems that exist, put AI
+                        where it helps, keep money and privacy deterministic and human-approved, and leave the customer
+                        able to own the result.
+                    </p>
+                    <p>
+                        Want to walk through the architecture or run the demo?
+                        <a href="../../contact.html">Get in touch</a>.
+                    </p>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+<!-- Main Content Ends -->
+
+<!-- Template JS Files -->
+<script src="../../js/jquery-3.5.0.min.js"></script>
+<script src="../../js/styleswitcher.js"></script>
+<script src="../../js/preloader.min.js"></script>
+<script src="../../js/fm.revealator.jquery.min.js"></script>
+<script src="../../js/imagesloaded.pkgd.min.js"></script>
+<script src="../../js/masonry.pkgd.min.js"></script>
+<script src="../../js/classie.js"></script>
+<script src="../../js/cbpGridGallery.js"></script>
+<script src="../../js/jquery.hoverdir.js"></script>
+<script src="../../js/popper.min.js"></script>
+<script src="../../js/bootstrap.js"></script>
+<script src="../../js/custom.js"></script>
+
+</body>
+
+</html>
