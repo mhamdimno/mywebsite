@@ -22,7 +22,19 @@ Cairo, Egypt · +20 155 6666 389 · +966 53 845 7121 · mohumed.hamdino@gmail.co
 - Automation: n8n workflows, Node.js functions, API orchestration, approvals, audit logging
 - Delivery: production rollout, observability, stakeholder management, Agile/Scrum, pre-sales support
 
-## Selected FDE Project
+## Selected FDE Projects
+
+### Atlas AI — Enterprise Knowledge Assistant
+
+*Independent FDE portfolio project · Saudi enterprise simulation (Sadeem Group) · 2026*
+
+Built a bilingual Arabic/English RAG workspace for a fictional Riyadh enterprise: employees ask HR, remote-work, security/PDPL and travel-policy questions and receive cited answers, while sensitive requests go to a human approval queue.
+
+**Architecture:** FastAPI + LangGraph (guard → retrieve → generate → validate) over Amazon Bedrock Nova Lite and Titan Embeddings V2, with ACL-filtered Qdrant search, S3 presigned uploads and PostgreSQL audit/memory. Deterministic EN/AR guardrails block prompt injection and secret extraction; no-evidence queries return a safe fallback.
+**Result:** 5 synthetic Saudi policies ingested; bilingual cited answers verified in English and Arabic; approvals, audit trail and a 72s live demo captured.
+
+**Stack:** Python, FastAPI, LangGraph, Amazon Bedrock, Amazon S3, Qdrant, PostgreSQL, Docker, GitHub Actions, Playwright, ffmpeg.
+**Case study:** [mhamdimno.github.io/mywebsite/projects/atlas/](https://mhamdimno.github.io/mywebsite/projects/atlas/)
 
 ### Tawseem — AI Claims Reconciliation
 

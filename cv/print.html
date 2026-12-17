@@ -54,8 +54,9 @@
   .skills strong{color:var(--ink)}
   .project{
     border:1px solid var(--line);border-left:3px solid var(--accent);background:var(--soft);
-    padding:6pt 8pt;border-radius:3px;break-inside:avoid;
+    padding:5.5pt 8pt;border-radius:3px;break-inside:avoid;
   }
+  .project + .project{margin-top:5pt}
   .project h3{margin:0;font-size:9.8pt;font-weight:800}
   .project .p-sub{color:var(--accent);font-size:8.2pt;font-weight:700;margin:1pt 0 3pt}
   .project p{margin:0 0 2pt}
@@ -126,6 +127,27 @@
 
 <section class="section">
   <h2>Selected FDE Projects</h2>
+  <div class="project">
+    <h3>Atlas AI &mdash; Enterprise Knowledge Assistant</h3>
+    <div class="p-sub">Independent FDE portfolio project &middot; Saudi enterprise simulation (Sadeem Group) &middot; 2026</div>
+    <p>
+      Built a bilingual Arabic/English RAG workspace for a fictional Riyadh enterprise: employees ask HR,
+      remote-work, security/PDPL and travel-policy questions and receive cited answers, while sensitive requests
+      go to a human approval queue.
+    </p>
+    <p>
+      <strong>Architecture:</strong> FastAPI + LangGraph (guard &rarr; retrieve &rarr; generate &rarr; validate)
+      over Amazon Bedrock Nova Lite and Titan Embeddings V2, with ACL-filtered Qdrant search, S3 presigned uploads
+      and PostgreSQL audit/memory. Deterministic EN/AR guardrails block prompt injection and secret extraction;
+      no-evidence queries return a safe fallback.
+      <strong>Result:</strong> 5 synthetic Saudi policies ingested; bilingual cited answers verified in English
+      and Arabic; approvals, audit trail and a 72s live demo captured.
+    </p>
+    <p class="stack">
+      <strong>Stack:</strong> Python, FastAPI, LangGraph, Amazon Bedrock, Amazon S3, Qdrant, PostgreSQL, Docker,
+      GitHub Actions, Playwright, ffmpeg. &nbsp;<strong>Case study:</strong> mhamdimno.github.io/mywebsite/projects/atlas/
+    </p>
+  </div>
   <div class="project">
     <h3>Tawseem &mdash; AI Claims Reconciliation</h3>
     <div class="p-sub">Independent FDE portfolio project &middot; Saudi healthcare simulation &middot; 2026</div>

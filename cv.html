@@ -202,6 +202,7 @@
             color: #2c3648;
         }
         .cv-project p:last-child { margin-bottom: 0; }
+        .cv-project + .cv-project { margin-top: 14px; }
         .cv-project .stack { color: var(--cv-muted); font-size: 12.5px; }
         .cv-proj-list { margin: 0; padding: 0; list-style: none; }
         .cv-proj-list li {
@@ -436,6 +437,29 @@
 
                     <section class="cv-sec">
                         <h2>Selected FDE Projects</h2>
+                        <div class="cv-project">
+                            <h3>Atlas AI &mdash; Enterprise Knowledge Assistant</h3>
+                            <div class="p-sub">Independent FDE portfolio project &middot; Saudi enterprise simulation &middot; 2026</div>
+                            <p>
+                                Built a bilingual Arabic/English RAG workspace for a fictional Riyadh enterprise:
+                                employees ask HR, remote-work, security/PDPL and travel-policy questions and receive
+                                cited answers, while sensitive requests go to a human approval queue.
+                            </p>
+                            <p>
+                                <strong>Architecture:</strong> FastAPI + LangGraph (guard &rarr; retrieve &rarr;
+                                generate &rarr; validate) over Amazon Bedrock Nova Lite and Titan Embeddings V2, with
+                                ACL-filtered Qdrant search, S3 presigned uploads and PostgreSQL audit/memory.
+                                Deterministic EN/AR guardrails block prompt injection and secret extraction; no-evidence
+                                queries return a safe fallback.
+                                <strong>Result:</strong> 5 synthetic Saudi policies ingested; bilingual cited answers
+                                verified in English and Arabic; approvals, audit trail and a 72s live demo captured.
+                            </p>
+                            <p class="stack">
+                                <strong>Stack:</strong> Python, FastAPI, LangGraph, Amazon Bedrock, Amazon S3, Qdrant,
+                                PostgreSQL, Docker, GitHub Actions, Playwright, ffmpeg.
+                                <a href="projects/atlas/index.html">Read the case study &rarr;</a>
+                            </p>
+                        </div>
                         <div class="cv-project">
                             <h3>Tawseem &mdash; AI Claims Reconciliation</h3>
                             <div class="p-sub">Independent FDE portfolio project &middot; Saudi healthcare simulation &middot; 2026</div>
@@ -695,7 +719,8 @@
 
             <div class="cv-foot">
                 Open to forward-deployed, solutions, integration and AI engineering roles in Saudi Arabia and the GCC.
-                Portfolio and case studies: <a href="projects/tawseem/index.html">Tawseem</a> &middot;
+                Portfolio and case studies: <a href="projects/atlas/index.html">Atlas AI</a> &middot;
+                <a href="projects/tawseem/index.html">Tawseem</a> &middot;
                 <a href="projects/najm-cold-chain/index.html">Najm Cold Chain</a> &middot;
                 <a href="mailto:mohumed.hamdino@gmail.com">mohumed.hamdino@gmail.com</a>
             </div>

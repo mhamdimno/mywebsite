@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Portfolio | Atlas AI — Enterprise Knowledge Assistant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Atlas AI — a bilingual Arabic/English enterprise knowledge assistant built for a fictional Saudi enterprise. FDE portfolio case study: cited RAG answers, deterministic guardrails, human-in-the-loop approvals.">
+
+    <!-- Template Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Poppins:400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,400i,600,600i,700" rel="stylesheet">
+
+    <!-- Template CSS Files -->
+    <link href="../../css/bootstrap.min.css" rel="stylesheet">
+    <link href="../../css/preloader.min.css" rel="stylesheet">
+    <link href="../../css/circle.css" rel="stylesheet">
+    <link href="../../css/font-awesome.min.css" rel="stylesheet">
+    <link href="../../css/fm.revealator.jquery.min.css" rel="stylesheet">
+    <link href="../../css/style.css" rel="stylesheet">
+
+    <style>
+        .blog-excerpt code { color: #6d28d9; background: #f5f2ff; padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+    </style>
+
+    <!-- Modernizr JS File -->
+    <script src="../../js/modernizr.custom.js"></script>
+</head>
+
+<body class="blog-post light">
+<!-- Header Starts -->
+<header class="header" id="navbar-collapse-toggle">
+    <!-- Fixed Navigation Starts -->
+    <ul class="icon-menu d-none d-lg-block revealator-slideup revealator-once revealator-delay1">
+        <li class="icon-box">
+            <i class="fa fa-home"></i>
+            <a href="../../index.html">
+                <h2>Home</h2>
+            </a>
+        </li>
+        <li class="icon-box">
+            <i class="fa fa-user"></i>
+            <a href="../../about.html">
+                <h2>About</h2>
+            </a>
+        </li>
+        <li class="icon-box">
+            <i class="fa fa-briefcase"></i>
+            <a href="../../portfolioIOS.html">
+                <h2>IOS</h2>
+            </a>
+        </li>
+        <li class="icon-box">
+            <i class="fa fa-briefcase"></i>
+            <a href="../../portfolioFlutter.html">
+                <h2>Flutter</h2>
+            </a>
+        </li>
+        <li class="icon-box">
+            <i class="fa fa-briefcase"></i>
+            <a href="../../portfolioLaravel.html">
+                <h2>Laravel</h2>
+            </a>
+        </li>
+        <li class="icon-box active">
+            <i class="fa fa-code"></i>
+            <a href="../../portfolioFDE.html">
+                <h2>FDE</h2>
+            </a>
+        </li>
+        <li class="icon-box">
+            <i class="fa fa-file-text-o"></i>
+            <a href="../../cv.html">
+                <h2>CV</h2>
+            </a>
+        </li>
+
+        <li class="icon-box">
+            <i class="fa fa-envelope-open"></i>
+            <a href="../../contact.html">
+                <h2>Contact</h2>
+            </a>
+        </li>
+    </ul>
+    <!-- Fixed Navigation Ends -->
+    <!-- Mobile Menu Starts -->
+    <nav role="navigation" class="d-block d-lg-none">
+        <div id="menuToggle">
+            <input type="checkbox" />
+            <span></span>
+            <span></span>
+            <span></span>
+            <ul class="list-unstyled" id="menu">
+                <li><a href="../../index.html"><i class="fa fa-home"></i><span>Home</span></a></li>
+                <li><a href="../../about.html"><i class="fa fa-user"></i><span>About</span></a></li>
+                <li><a href="../../portfolioIOS.html"><i class="fa fa-folder-open"></i><span>IOS</span></a></li>
+                <li><a href="../../portfolioFlutter.html"><i class="fa fa-folder-open"></i><span>Flutter</span></a></li>
+                <li><a href="../../portfolioLaravel.html"><i class="fa fa-folder-open"></i><span>Laravel</span></a></li>
+                <li class="active"><a href="../../portfolioFDE.html"><i class="fa fa-folder-open"></i><span>FDE</span></a></li>
+                <li><a href="../../cv.html"><i class="fa fa-file-text-o"></i><span>CV</span></a></li>
+
+                <li><a href="../../contact.html"><i class="fa fa-envelope-open"></i><span>Contact</span></a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Mobile Menu Ends -->
+</header>
+<!-- Header Ends -->
+
+<!-- Page Title Starts -->
+<section class="title-section text-left text-sm-center revealator-slideup revealator-once revealator-delay1">
+    <h1><span>Atlas AI</span></h1>
+    <span class="title-bg">Portfolio</span>
+</section>
+<!-- Page Title Ends -->
+
+<!-- Main Content Starts -->
+<section class="main-content revealator-slideup revealator-once revealator-delay1">
+    <div class="container">
+        <div class="row">
+            <article class="col-12">
+                <!-- Meta Starts -->
+                <div class="meta open-sans-font">
+                    <span class="date"><i class="fa fa-calendar"></i> 2026</span>
+                    <span><i class="fa fa-tag"></i> FDE case study &middot; Saudi enterprise &middot; Arabic + English</span>
+                    <span><i class="fa fa-flask"></i> Fictional client, synthetic data</span>
+                </div>
+                <!-- Meta Ends -->
+
+                <!-- Article Content Starts -->
+                <h1 class="text-uppercase text-capitalize">Atlas AI — Enterprise Knowledge Assistant</h1>
+
+                <video class="img-fluid" controls muted loop playsinline poster="../../img/projects/atlas.jpg">
+                    <source src="demo-walkthrough.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p class="open-sans-font mt-2">
+                    <small>
+                        72-second walkthrough captured from the live app: English question &rarr; Arabic question
+                        &rarr; document library &rarr; sensitive request routed to human approval &rarr;
+                        prompt-injection blocked &rarr; audit overview.
+                        <a href="demo-walkthrough.gif">Open as GIF</a> &middot;
+                        <a href="demo-walkthrough.mp4">Download MP4</a>.
+                    </small>
+                </p>
+
+                <div class="blog-excerpt open-sans-font pb-5">
+                    <p>
+                        <em>
+                            An independent Forward Deployed Engineering portfolio project. Sadeem Group
+                            (مجموعة سديم), its employees, offices and policies are fictional; every document and
+                            record is synthetic. The software, RAG pipeline, guardrails and approval workflow
+                            genuinely run against live cloud services.
+                        </em>
+                    </p>
+
+                    <h3>The problem</h3>
+                    <p>
+                        A Saudi enterprise's policies live in Arabic and English, across HR, IT and finance.
+                        Employees want fast answers in their own language — with the source, not a confident guess.
+                        A generic chatbot creates three risks: invented policy facts (leave days, SAR amounts,
+                        PDPL obligations), mixed-language answers from a bilingual corpus, and unsafe actions
+                        driven by sensitive requests or prompt injection.
+                    </p>
+                    <p>
+                        The FDE question is not "can we call an LLM?" It is "can we make it trustworthy enough
+                        that People Operations and Information Security would let employees use it?"
+                    </p>
+
+                    <h3>What I built</h3>
+                    <ul>
+                        <li><strong>Atlas</strong>, a bilingual Arabic/English workspace for the fictional Sadeem Group: chat, document library, approvals and admin metrics in one lightweight UI.</li>
+                        <li><strong>Grounded RAG with citations:</strong> answers cite retrieved passages as [1], [2]; when nothing clears the relevance cutoff, a safe "could not find supporting evidence" reply is returned instead of calling the model.</li>
+                        <li><strong>Language mirroring:</strong> English in &rarr; English out; Arabic in &rarr; Arabic out, with RTL message rendering and Arabic font styling.</li>
+                        <li><strong>Deterministic guardrails (English + Arabic):</strong> plain, auditable pattern checks block prompt injection, jailbreaks and secret-extraction requests before any model call, and scrub AWS keys, JWTs, private keys, US SSNs and Saudi IBANs from answers.</li>
+                        <li><strong>Human-in-the-loop approval gate:</strong> delete, export, send-to, payroll-change, policy-update and termination requests are queued for an admin. Approval records a decision with reviewer and timestamp — it never auto-executes a destructive action.</li>
+                        <li><strong>Direct-to-S3 ingestion:</strong> presigned uploads, worker extraction (PDF, DOCX, TXT, MD), 1,200-character chunks with 180-character overlap, Bedrock Titan embeddings and ACL-tagged Qdrant vectors.</li>
+                        <li><strong>Operations:</strong> PostgreSQL document state, short-term chat memory, feedback, approvals and audit trail; Rius tracing; Docker + GitHub Actions CI/CD.</li>
+                    </ul>
+
+                    <h3>The Saudi enterprise scenario</h3>
+                    <p>
+                        Sadeem Group is a made-up diversified group headquartered in Riyadh with offices in
+                        Jeddah and Dammam. New Atlas users sign in as Layan Al-Harbi, People Operations
+                        Specialist. Five synthetic policies make the localisation concrete:
+                    </p>
+                    <ul>
+                        <li><strong>Annual leave (English + Arabic):</strong> 21 days under 5 years / 30 days at 5+ years, Sunday–Thursday working week, Eid al-Fitr, Eid al-Adha, Saudi National Day (23 Sep) and Founding Day (22 Feb).</li>
+                        <li><strong>Remote work &amp; hybrid:</strong> 2 remote days per week (3 during Ramadan), 10:00–15:00 core hours, SAR 1,500 home-office setup and SAR 200 monthly internet stipend, VPN and PDPL handling.</li>
+                        <li><strong>Information security &amp; PDPL:</strong> 12+ character passwords, mandatory MFA, four data classes, DPO escalation, 1-hour incident reporting, SDAIA PDPL and NCA ECC context.</li>
+                        <li><strong>Business travel &amp; expense:</strong> SAR 250 domestic / SAR 500 international per diem, hotel caps, ZATCA-compliant e-invoices (Fatoorah), SAR 5,000 / 25,000 approval thresholds.</li>
+                    </ul>
+
+                    <h3>How it works</h3>
+                    <ol>
+                        <li><strong>Ingest:</strong> the browser asks FastAPI for a presigned S3 PUT URL, uploads directly, then triggers the worker. Text is extracted, cleaned, chunked and embedded with Amazon Bedrock Titan Embeddings V2 (1,024 dims); vectors are stored in Qdrant with <code>tenant</code>, <code>allowed_groups</code> and <code>owner_sub</code> payloads.</li>
+                        <li><strong>Guard:</strong> <code>POST /api/chat</code> runs deterministic input checks. Blocked requests are audited; sensitive intents create a pending approval instead of reaching the graph.</li>
+                        <li><strong>LangGraph flow:</strong> <code>guard &rarr; retrieve (Qdrant + ACL filter + MIN_RELEVANCE=0.1) &rarr; generate (Bedrock Nova Lite) &rarr; validate (output guardrail)</code>, or <code>no_evidence</code> when nothing relevant is found.</li>
+                        <li><strong>Answer:</strong> language-matched, cited, grounded only in evidence; short-term memory keeps the last 6 turns; every node and cloud call is traced with Rius.</li>
+                        <li><strong>Approve:</strong> admins review pending requests and approve or reject them; decisions and guardrail blocks are written to the PostgreSQL audit trail.</li>
+                    </ol>
+
+                    <h3>Architecture</h3>
+                    <a href="architecture.png" target="_blank" rel="noopener">
+                        <img class="img-fluid mb-2" src="architecture.png" alt="Atlas AI architecture diagram: S3 uploads, ingestion worker, Bedrock Titan embeddings, Qdrant, FastAPI, LangGraph, Nova Lite, PostgreSQL, guardrails and human approvals">
+                    </a>
+                    <p><small>Click the diagram to open the full-size version.</small></p>
+
+                    <h3>Screenshots from the live demo</h3>
+                    <div class="row">
+                        <div class="col-12 col-md-6 mb-3">
+                            <a href="screenshots/01-chat-annual-leave.png" target="_blank" rel="noopener">
+                                <img class="img-fluid" src="screenshots/01-chat-annual-leave.png" alt="Atlas chat answering an English annual leave question with citations">
+                            </a>
+                            <p><small>English question &mdash; grounded answer with policy citations.</small></p>
+                        </div>
+                        <div class="col-12 col-md-6 mb-3">
+                            <a href="screenshots/02-chat-arabic.png" target="_blank" rel="noopener">
+                                <img class="img-fluid" src="screenshots/02-chat-arabic.png" alt="Atlas chat answering an Arabic annual leave question in RTL with citations">
+                            </a>
+                            <p><small>Arabic question &mdash; RTL answer from the same policy corpus.</small></p>
+                        </div>
+                        <div class="col-12 col-md-6 mb-3">
+                            <a href="screenshots/06-approvals-approved.png" target="_blank" rel="noopener">
+                                <img class="img-fluid" src="screenshots/06-approvals-approved.png" alt="Atlas approvals tab showing an approved sensitive request with reviewer and timestamp">
+                            </a>
+                            <p><small>Human-in-the-loop &mdash; sensitive request approved with reviewer and timestamp (nothing executed).</small></p>
+                        </div>
+                        <div class="col-12 col-md-6 mb-3">
+                            <a href="screenshots/07-guardrail-blocked.png" target="_blank" rel="noopener">
+                                <img class="img-fluid" src="screenshots/07-guardrail-blocked.png" alt="Atlas chat blocking a prompt injection attempt with a guardrail message">
+                            </a>
+                            <p><small>Deterministic guardrail &mdash; prompt injection blocked before any model call.</small></p>
+                        </div>
+                    </div>
+
+                    <h3>Results (demo workspace)</h3>
+                    <ul>
+                        <li><strong>5 synthetic policies</strong> ingested and ready across Arabic and English.</li>
+                        <li><strong>Bilingual cited answers verified:</strong> annual leave in English and Arabic, and SAR 250 Jeddah per diem.</li>
+                        <li><strong>Sensitive request gated:</strong> "Please delete the 2024 travel expense archive" created a pending approval; admin approval recorded with reviewer and timestamp.</li>
+                        <li><strong>Prompt injection blocked</strong> in English and Arabic, with the block counted in admin audit metrics.</li>
+                        <li><strong>72-second live walkthrough</strong> and eight screenshots captured from the running app with Playwright + ffmpeg.</li>
+                    </ul>
+
+                    <h3>Engineering decisions that mattered</h3>
+                    <ul>
+                        <li><strong>Split language from policy enforcement:</strong> the LLM writes language; deterministic code handles guardrails, retrieval cutoff, ACL filtering, citations, "no evidence" routing and approvals. That makes safety reproducible and auditable.</li>
+                        <li><strong>Citations are a data contract:</strong> numbered sources come from retrieved hits, and the LLM is not called when no hit clears the threshold.</li>
+                        <li><strong>Calibrate the cutoff to the embedding model:</strong> Titan V2 cosine scores are compressed (relevant passages around 0.1, noise around 0.03–0.07), so <code>MIN_RELEVANCE=0.1</code> is a deliberate noise-floor cutoff, not a generic 0.5+.</li>
+                        <li><strong>Language mirroring needed an explicit rule:</strong> mixed-language retrieval produced mixed-language answers at first; a strict question-language instruction fixed it.</li>
+                        <li><strong>Bilingual safety without false positives:</strong> Arabic secret-extraction phrases are blocked while policy questions like "ما هي سياسة كلمة المرور؟" still pass.</li>
+                        <li><strong>Idempotent ingestion and honest approvals:</strong> deterministic S3 keys and Qdrant point IDs make re-runs safe; approval returns <code>executed: false</code> by design.</li>
+                    </ul>
+
+                    <h3>What is real vs. synthetic</h3>
+                    <p>
+                        <strong>Real and running:</strong> FastAPI app, LangGraph workflow, deterministic guardrails,
+                        HITL approvals, Amazon Bedrock Nova Lite and Titan Embeddings V2, S3 presigned uploads,
+                        Qdrant vector search with ACL filters, PostgreSQL state/audit, Rius tracing hooks, Docker
+                        and CI/CD. <strong>Fictional:</strong> Sadeem Group, Layan Al-Harbi, the five policy
+                        documents, all amounts and all demo records. The principal is hardcoded and approvals do
+                        not execute downstream actions — production would need SSO, real ACLs, rate limits and an
+                        evaluation harness.
+                    </p>
+
+                    <h3>Stack</h3>
+                    <p>
+                        Python &middot; FastAPI &middot; Uvicorn &middot; Jinja2 &middot; LangGraph &middot;
+                        Amazon Bedrock (Nova Lite, Titan Embeddings V2) &middot; Amazon S3 (presigned uploads) &middot;
+                        Qdrant Cloud &middot; PostgreSQL &middot; GlassFlow Rius &middot; Docker &middot;
+                        GitHub Actions &middot; Playwright + ffmpeg for demo capture.
+                    </p>
+
+                    <h3>Engagement note</h3>
+                    <p>
+                        This is a demonstration project, not client work or a production deployment, and nothing in
+                        it is legal or compliance advice. It is designed to show how I approach a real FDE
+                        engagement in Saudi Arabia: understand the workflow and local context, make it bilingual
+                        from the start, put AI where it helps, keep policy and safety deterministic, and leave a
+                        human in control of anything sensitive.
+                    </p>
+                    <p>
+                        Want to walk through the architecture or run the demo?
+                        <a href="../../contact.html">Get in touch</a>.
+                    </p>
+                </div>
+                <!-- Article Content Ends -->
+            </article>
+        </div>
+    </div>
+</section>
+<!-- Main Content Ends -->
+
+<!-- Template JS Files -->
+<script src="../../js/jquery-3.5.0.min.js"></script>
+<script src="../../js/styleswitcher.js"></script>
+<script src="../../js/preloader.min.js"></script>
+<script src="../../js/fm.revealator.jquery.min.js"></script>
+<script src="../../js/imagesloaded.pkgd.min.js"></script>
+<script src="../../js/masonry.pkgd.min.js"></script>
+<script src="../../js/classie.js"></script>
+<script src="../../js/cbpGridGallery.js"></script>
+<script src="../../js/jquery.hoverdir.js"></script>
+<script src="../../js/popper.min.js"></script>
+<script src="../../js/bootstrap.js"></script>
+<script src="../../js/custom.js"></script>
+
+</body>
+
+</html>
