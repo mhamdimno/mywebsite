@@ -1,24 +1,28 @@
 # Mohamed Hamdino
 
-**Forward Deployed Engineer · Solutions Engineer · Software Engineer**
+**Forward Deployed Engineer · Swift · Flutter · Laravel · DevOps**
 
 Cairo, Egypt · +20 155 6666 389 · +966 53 845 7121 · mohumed.hamdino@gmail.com
 [LinkedIn](https://www.linkedin.com/in/mohamed-hamdino-252979165/) · [GitHub](https://github.com/mhamdimno) · [Portfolio](https://mhamdimno.github.io/mywebsite/) · [Udemy](https://www.udemy.com/user/mhamdino/)
 
-**Open to relocation:** Riyadh / Saudi Arabia / GCC · **Arabic** native · **English** professional · KSA client experience
+**Open to relocation:** Riyadh / Saudi Arabia / GCC · **Arabic** native · **English** professional · KSA client experience · **8 years** across Swift, Flutter, Laravel & DevOps
 
 ---
 
 ## Summary
 
-**Forward Deployed Engineer and software engineer with 7+ years and 80+ published apps.** I embed with customer teams, map how the work is really done, integrate the systems they already run, and ship AI-assisted products end-to-end — discovery → prototype → production — with evaluation, guardrails and human-in-the-loop controls. Strong mobile (Flutter, native iOS) and backend (Laravel, Node.js, Python) background, plus n8n workflow automation and MLOps fundamentals. KSA market experience with Saudi clients; open to relocation.
+**Forward Deployed Engineer and software engineer with 8 years of experience in Swift, Flutter, Laravel and DevOps, and 80+ published apps.** I embed with customer teams, map how the work is really done, integrate the systems they already run, and ship AI-assisted products end-to-end — discovery → prototype → production — with evaluation, guardrails and human-in-the-loop controls. I have shipped mobile and backend products for Saudi companies and GCC clients, built Saudi-context FDE projects (enterprise knowledge, healthcare claims, cold chain, HR policy, retail support), and communicate natively in Arabic and professionally in English. Open to relocation to Riyadh / Saudi Arabia.
 
 ## Core Capabilities
 
 - Forward Deployed Engineering, Solutions Engineering, Customer Engineering, Integration Engineering
 - Customer discovery, technical discovery, PoC, solution architecture, implementation, customer enablement
-- Legacy integration: REST APIs, SQL, CSV exports, e-mail/PDF ingestion, webhooks
-- AI/LLM integration: structured extraction, prompt engineering, evaluation, guardrails, HITL
+- **Swift & iOS:** native iOS delivery — Swift, SwiftUI, UIKit, MVVM/VIPER, App Store release, CI/CD
+- **Flutter:** cross-platform apps for iOS, Android and web — Bloc/Cubit, GetX, Riverpod, payments, maps
+- **Laravel & backend:** Laravel/PHP APIs, Node.js, Python, MySQL/PostgreSQL, payments, third-party integrations
+- **DevOps & cloud:** Docker, Kubernetes, AWS/Azure/GCP, GitHub Actions, CI/CD, observability, release management
+- **Saudi market:** KSA client delivery, Arabic/English stakeholder communication, PDPL-aware data handling, Vision 2030 digital transformation
+- Legacy integration: REST APIs, SQL, CSV exports, e-mail/PDF ingestion, webhooks; AI/LLM integration: structured extraction, prompt engineering, evaluation, guardrails, HITL
 - Automation: n8n workflows, Node.js functions, API orchestration, approvals, audit logging
 - Delivery: production rollout, observability, stakeholder management, Agile/Scrum, pre-sales support
 
@@ -84,8 +88,10 @@ Built an AI customer-support console for a simulated Saudi online store: a LangG
 **Stack:** Python, FastAPI, LangGraph, PostgreSQL, Qdrant (FastEmbed), DeepSeek V4.1 Flash, NeMo Guardrails, Docker.
 **Case study:** [mhamdimno.github.io/mywebsite/projects/ridha-nakhla/](https://mhamdimno.github.io/mywebsite/projects/ridha-nakhla/)
 
-## Selected Projects — Laravel, Automation & MLOps
+## Selected Projects — Flutter, Laravel, DevOps, Automation & MLOps
 
+- **Flutter — 80+ Mobile Apps (iOS, Android & Web).** Launched for clients in Saudi Arabia, the GCC, the US and Egypt across e-commerce, services and salons, real estate, education, logistics and tracking, fintech/payments, and social/chat.
+- **DevOps — CI/CD & Release Pipelines.** GitHub Actions, Fastlane and Codemagic pipelines for automated build, test, signing and App Store / Google Play release; Dockerized services with logging, monitoring and observability.
 - **Laravel — Consulting Idea (Healthcare Consultation Platform).** API + admin for appointment scheduling, video calls, full chat and payments; role-based access and CI/CD.
 - **Laravel — Shpino E-commerce (Multi-vendor Commerce Backend).** Catalog, cart, orders, payments, shipping and admin; REST API consumed by a Flutter storefront.
 - **Laravel — Team Pro (Services Marketplace Backend).** Provider/client roles, time-slot booking, payments, notifications and admin reporting.
@@ -96,47 +102,48 @@ Built an AI customer-support console for a simulated Saudi online store: a LangG
 ## Experience
 
 ### LockerSuites — USA (Remote)
-**Mobile Developer · Flutter + Native iOS** | Feb 2022 – Present
+**Mobile Developer · Swift (Native iOS), Flutter & Release DevOps** | Feb 2022 – Present
 
-- Build and maintain Flutter + native iOS apps for a US startup: Flutter web, QR scanner, CallKit, clean architecture; led the mobile team and shared base code.
-- Own two apps from scratch (Cubit, Mason, GetX, maps) and work directly with founders in English from discovery to App Store / Google Play release, QA and post-launch.
+- Build and ship Flutter + native Swift/iOS apps for a US startup: Flutter web, QR scanner, CallKit, clean architecture; led the mobile team and shared base code.
+- Own two apps from scratch (Cubit, Mason, GetX, maps) and work directly with founders in English from discovery to App Store / Google Play release, QA, CI/CD and post-launch.
 
 ### Awamer Alshabaka — Saudi Arabia
-**iOS Developer** | Jul 2020 – Jul 2022
+**iOS Developer (Swift)** | Jul 2020 – Jul 2022
 
-- Led iOS development for 20+ native Swift apps from scratch across e-commerce, chat and real estate; supported and enhanced 15 existing apps.
-- Delivered large-scale features with MVVM, VIPER, modular architecture, unit tests, CI/CD and App Store release.
+- Led iOS development for 20+ native Swift apps from scratch for Saudi clients across e-commerce, chat and real estate; supported and enhanced 15 existing apps.
+- Delivered large-scale features with MVVM, VIPER, modular architecture, unit tests, CI/CD pipelines and App Store release.
 
 ### Albawariq — Saudi Arabia (Remote)
 **Flutter Developer & Trainer** | Jan 2021 – Jun 2025
 
-- Delivered 8+ Flutter apps across sectors, including payments, maps, background tasks and custom UI.
+- Delivered 8+ Flutter apps for Saudi clients across sectors, including payments, maps, background tasks and custom UI.
 - Trained junior Flutter developers, reviewed code and raised team delivery quality.
 
-### Freelance — Mobile, Laravel & Node.js
+### Freelance — Swift, Flutter, Laravel & Node.js
 **Mobile / Backend Developer · Project Manager** | 2018 – Present
 
-- Delivered 40+ mobile apps and Laravel/Node.js backends for clients across the GCC and Egypt; handled Agile delivery, client communication and project management.
-- Built REST APIs, payments, chat, maps, notifications and admin panels; integrated third-party services and led release cycles end-to-end.
+- Delivered 40+ mobile apps (Swift, Flutter) and Laravel/Node.js backends for clients across Saudi Arabia, the GCC and Egypt; handled Agile delivery, client communication and project management.
+- Built REST APIs, payments, chat, maps, notifications and admin panels; set up CI/CD, integrated third-party services and led release cycles end-to-end.
 
 ### Bremix — Mansoura, Egypt
-**iOS Developer** | Jul 2018 – Jun 2020
+**iOS Developer (Swift)** | Jul 2018 – Jun 2020
 
-- Fixed production bugs and optimized performance for 4+ apps, improving stability and user experience.
+- Fixed production bugs and optimized performance for 4+ Swift apps, improving stability and user experience.
 - Built features with Firebase, chat, REST APIs, multipart uploads, maps, localization, notifications and responsive Auto Layout.
 
 ## Technical Skills
 
 - **FDE & Delivery:** Forward Deployed Engineering, Solutions Engineering, Customer Engineering, Integration Engineering, Technical Discovery, Customer Discovery, Proof of Concept (PoC), Solution Architecture, Implementation, Production Rollout, Customer Enablement, Stakeholder Management, Executive Communication, Pre-Sales Support, Agile, Scrum.
+- **Swift & iOS:** Swift, SwiftUI, UIKit, Objective-C, MVVM, VIPER, Clean Architecture, TDD, Auto Layout, CallKit, maps, in-app purchases, QR scanning, localization, Firebase, Fastlane, Codemagic, App Store release.
+- **Flutter & Dart:** Flutter, Dart, Bloc, Cubit, GetX, Provider, Riverpod, Mason, Flutter Web, clean architecture, payments, maps, background tasks, custom UI, QR scanning, App Store & Google Play release.
+- **Laravel & Backend:** Laravel, PHP, REST APIs, MySQL, Node.js, FastAPI, Flask, Pydantic, WebSockets, Webhooks, authentication, retries, rate limits, data pipelines, SQLite, PostgreSQL, payments (Stripe, Apple Pay, Google Pay), PDF/e-mail parsing, admin panels.
+- **DevOps & Cloud:** AWS, Azure, GCP, Vertex AI, Docker, Kubernetes, Linux, Git, GitHub Actions, CI/CD, Fastlane, Codemagic, logging, monitoring, observability, cost optimization.
 - **Agentic AI & LLM:** LLMs, prompt engineering, RAG, embeddings, vector search, vector databases (pgvector, Chroma, Pinecone), structured outputs, tool/function calling, AI agents, multi-agent orchestration, ReAct, Plan-and-Execute, agent state & memory, LangChain, LangGraph, LlamaIndex, CrewAI, Google ADK, OpenAI Agents SDK, MCP (Model Context Protocol), model integration, guardrails, AI evaluation, AI observability.
 - **AI Dev Tools:** Cursor, Claude Code, Codex, GitHub Copilot, Vertex AI, OpenAI / Claude / Gemini APIs.
-- **Languages:** Python, TypeScript, JavaScript, SQL, Swift, Objective-C, Dart, PHP, Bash; Java & Go (working knowledge).
-- **Backend & APIs:** FastAPI, Flask, Pydantic, Node.js, Laravel, REST APIs, WebSockets, Webhooks, authentication, retries, rate limits, data pipelines, MySQL, SQLite, PostgreSQL, payments (Stripe, Apple Pay, Google Pay), PDF/e-mail parsing, admin panels.
-- **Mobile:** iOS, SwiftUI, UIKit, Flutter, Bloc, Cubit, GetX, Provider, Riverpod, Clean Architecture, MVVM, VIPER, TDD, Fastlane, Codemagic, GitHub Actions, Flutter Web, QR scanning, CallKit, maps, in-app purchases.
+- **Languages:** Swift, Dart, PHP, Python, TypeScript, JavaScript, SQL, Objective-C, Bash; Java & Go (working knowledge).
 - **Automation:** n8n, Node.js functions, cron, webhooks, Google Sheets, Slack, email automation, workflow orchestration, human approval, retries, audit logging.
 - **Data & MLOps:** SQL, PostgreSQL, pandas, ETL, data validation, data quality, Snowflake, Databricks, Palantir Foundry, MLflow, model monitoring, drift checks, Docker, CI/CD, observability, cost optimization.
-- **Cloud & DevOps:** AWS, Azure, GCP, Vertex AI, Docker, Kubernetes, Linux, Git, GitHub Actions, CI/CD, logging, monitoring.
-- **Domain:** healthcare, finance, telecom, government, enterprise data platforms.
+- **Domain:** healthcare, finance, telecom, government, enterprise data platforms; Saudi/GCC enterprise context.
 
 ## Leadership & Teaching
 
@@ -156,5 +163,5 @@ Mansoura University, Mansoura, Egypt · 2013–2018
 
 ---
 
-Portfolio and case study: [mhamdimno.github.io/mywebsite](https://mhamdimno.github.io/mywebsite/) · Code: [github.com/mhamdimno](https://github.com/mhamdimno)
-Open to forward-deployed, solutions, integration and AI engineering roles in Saudi Arabia and the GCC.
+Portfolio and case studies: [mhamdimno.github.io/mywebsite](https://mhamdimno.github.io/mywebsite/) · Code: [github.com/mhamdimno](https://github.com/mhamdimno)
+Open to forward-deployed, solutions, integration and AI engineering roles in Riyadh, Saudi Arabia and the GCC.
