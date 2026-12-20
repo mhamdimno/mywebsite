@@ -11,7 +11,7 @@ Cairo, Egypt · +20 155 6666 389 · +966 53 845 7121 · mohumed.hamdino@gmail.co
 
 ## Summary
 
-**Forward Deployed Engineer and software engineer with 8 years of experience in Swift, Flutter, Laravel and DevOps, and 80+ published apps.** I embed with customer teams, map how the work is really done, integrate the systems they already run, and ship AI-assisted products end-to-end — discovery → prototype → production — with evaluation, guardrails and human-in-the-loop controls. I have shipped mobile and backend products for Saudi companies and GCC clients, built Saudi-context FDE projects (enterprise knowledge, healthcare claims, cold chain, HR policy, retail support), and communicate natively in Arabic and professionally in English. Open to relocation to Riyadh / Saudi Arabia.
+**Forward Deployed Engineer and software engineer with 8 years of experience in Swift, Flutter, Laravel and DevOps, and 80+ published apps.** I embed with customer teams, map how the work is really done, integrate the systems they already run, and ship AI-assisted products end-to-end — discovery → prototype → production — with evaluation, guardrails and human-in-the-loop controls. I have shipped mobile and backend products for Saudi companies and GCC clients, built Saudi-context FDE projects (tender qualification, enterprise knowledge, healthcare claims, cold chain, HR policy, retail support), and communicate natively in Arabic and professionally in English. Open to relocation to Riyadh / Saudi Arabia.
 
 ## Core Capabilities
 
@@ -27,6 +27,19 @@ Cairo, Egypt · +20 155 6666 389 · +966 53 845 7121 · mohumed.hamdino@gmail.co
 - Delivery: production rollout, observability, stakeholder management, Agile/Scrum, pre-sales support
 
 ## Selected FDE Projects
+
+### Mizan — Agentic Tender Qualification & Compliance Copilot
+
+*Independent FDE portfolio project · Saudi procurement simulation · 2026*
+
+Built a bilingual EN/AR tender qualification copilot for a fictional Saudi infrastructure contractor: Google ADK sequential agents over two private MCP servers, deterministic compliance/commercial scoring, EN/AR guardrails and a mandatory human approval gate.
+
+**Architecture:** ADK `SequentialAgent` (intake → compliance → commercial → strategy) with per-agent MCP tool allowlists; the deterministic engine owns 13 rule types, BOQ costing, bid bond, working-capital gap and the bid/conditional-bid/no-bid decision. The governance MCP server recomputes the engine decision and rejects mismatched tickets; no bid-submission tool exists.
+**Security & evaluation:** EN/AR prompt-injection and secret-extraction patterns, sentence-level indirect-injection quarantine, PII/secret redaction, RBAC and append-only audit; 12-item golden set with deterministic hard checks and LLM-as-judge (offline rubric in CI, Ollama/Vertex judges).
+**Result:** conditional bid 80.5 and no-bid 50.3 on two synthetic tenders; 29 tests; offline eval gate 8/8 positives, 4/4 negatives rejected, mean 4.941; local Ollama judge 8/8, 4/4, mean 5.0; 15 screenshots and a 36s demo; container built and smoke-tested locally.
+
+**Stack:** Python 3.12, Google ADK 2.17, MCP 2.4, FastAPI, SQLite, Docker, Cloud Build, Cloud Run, Terraform, Vertex AI (production path), GitHub Actions.
+**Case study:** [mhamdimno.github.io/mywebsite/projects/mizan/](https://mhamdimno.github.io/mywebsite/projects/mizan/)
 
 ### Atlas AI — Enterprise Knowledge Assistant
 
@@ -137,8 +150,8 @@ Built an AI customer-support console for a simulated Saudi online store: a LangG
 - **Swift & iOS:** Swift, SwiftUI, UIKit, Objective-C, MVVM, VIPER, Clean Architecture, TDD, Auto Layout, CallKit, maps, in-app purchases, QR scanning, localization, Firebase, Fastlane, Codemagic, App Store release.
 - **Flutter & Dart:** Flutter, Dart, Bloc, Cubit, GetX, Provider, Riverpod, Mason, Flutter Web, clean architecture, payments, maps, background tasks, custom UI, QR scanning, App Store & Google Play release.
 - **Laravel & Backend:** Laravel, PHP, REST APIs, MySQL, Node.js, FastAPI, Flask, Pydantic, WebSockets, Webhooks, authentication, retries, rate limits, data pipelines, SQLite, PostgreSQL, payments (Stripe, Apple Pay, Google Pay), PDF/e-mail parsing, admin panels.
-- **DevOps & Cloud:** AWS, Azure, GCP, Vertex AI, Docker, Kubernetes, Linux, Git, GitHub Actions, CI/CD, Fastlane, Codemagic, logging, monitoring, observability, cost optimization.
-- **Agentic AI & LLM:** LLMs, prompt engineering, RAG, embeddings, vector search, vector databases (pgvector, Chroma, Pinecone), structured outputs, tool/function calling, AI agents, multi-agent orchestration, ReAct, Plan-and-Execute, agent state & memory, LangChain, LangGraph, LlamaIndex, CrewAI, Google ADK, OpenAI Agents SDK, MCP (Model Context Protocol), model integration, guardrails, AI evaluation, AI observability.
+- **DevOps & Cloud:** AWS, Azure, GCP, Google Cloud Run, Vertex AI, Docker, Kubernetes, Terraform, Linux, Git, GitHub Actions, CI/CD, Fastlane, Codemagic, logging, monitoring, observability, cost optimization.
+- **Agentic AI & LLM:** LLMs, prompt engineering, RAG, embeddings, vector search, vector databases (pgvector, Chroma, Pinecone), structured outputs, tool/function calling, AI agents, multi-agent orchestration, ReAct, Plan-and-Execute, agent state & memory, LangChain, LangGraph, LlamaIndex, CrewAI, Google ADK, OpenAI Agents SDK, MCP (Model Context Protocol), model integration, guardrails, AI evaluation, LLM-as-judge, AI observability.
 - **AI Dev Tools:** Cursor, Claude Code, Codex, GitHub Copilot, Vertex AI, OpenAI / Claude / Gemini APIs.
 - **Languages:** Swift, Dart, PHP, Python, TypeScript, JavaScript, SQL, Objective-C, Bash; Java & Go (working knowledge).
 - **Automation:** n8n, Node.js functions, cron, webhooks, Google Sheets, Slack, email automation, workflow orchestration, human approval, retries, audit logging.

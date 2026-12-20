@@ -400,9 +400,9 @@
                 I embed with customer teams, map how the work is really done, integrate the systems they already run,
                 and ship AI-assisted products end-to-end &mdash; discovery &rarr; prototype &rarr; production &mdash;
                 with evaluation, guardrails and human-in-the-loop controls. I have shipped mobile and backend products
-                for Saudi companies and GCC clients, built Saudi-context FDE projects (enterprise knowledge, healthcare
-                claims, cold chain, HR policy, retail support), and communicate natively in Arabic and professionally
-                in English. Open to relocation to Riyadh / Saudi Arabia.
+                for Saudi companies and GCC clients, built Saudi-context FDE projects (tender qualification,
+                enterprise knowledge, healthcare claims, cold chain, HR policy, retail support), and communicate
+                natively in Arabic and professionally in English. Open to relocation to Riyadh / Saudi Arabia.
             </p>
 
             <div class="cv-contact">
@@ -440,6 +440,31 @@
 
                     <section class="cv-sec">
                         <h2>Selected FDE Projects</h2>
+                        <div class="cv-project">
+                            <h3>Mizan &mdash; Agentic Tender Qualification &amp; Compliance Copilot</h3>
+                            <div class="p-sub">Independent FDE portfolio project &middot; Saudi procurement simulation &middot; 2026</div>
+                            <p>
+                                Built a bilingual EN/AR tender qualification copilot for a fictional Saudi
+                                infrastructure contractor: Google ADK sequential agents over two private MCP servers
+                                (read-only tender vault + stateful governance), deterministic compliance/commercial
+                                scoring, EN/AR injection and PII guardrails, and a mandatory human approval gate.
+                            </p>
+                            <p>
+                                <strong>Architecture:</strong> ADK <code>SequentialAgent</code> (intake &rarr;
+                                compliance &rarr; commercial &rarr; strategy) with per-agent MCP tool allowlists.
+                                The deterministic engine owns 13 rule types, BOQ costing, bid bond, working-capital
+                                gap and the bid/conditional-bid/no-bid decision; governance recomputes and rejects
+                                mismatched agent tickets; no submit tool exists.
+                                <strong>Result:</strong> conditional bid 80.5 and no-bid 50.3 on two synthetic tenders;
+                                29 tests; offline eval gate 8/8 positives and 4/4 negatives rejected (mean 4.941);
+                                local Ollama judge 8/8, 4/4, mean 5.0; 15 screenshots and a 36s demo.
+                            </p>
+                            <p class="stack">
+                                <strong>Stack:</strong> Python 3.12, Google ADK 2.17, MCP 2.4, FastAPI, SQLite,
+                                Docker, Cloud Build, Cloud Run, Terraform, Vertex AI (production path), GitHub Actions.
+                                <a href="projects/mizan/index.html">Read the case study &rarr;</a>
+                            </p>
+                        </div>
                         <div class="cv-project">
                             <h3>Atlas AI &mdash; Enterprise Knowledge Assistant</h3>
                             <div class="p-sub">Independent FDE portfolio project &middot; Saudi enterprise simulation &middot; 2026</div>
@@ -740,7 +765,8 @@
 
             <div class="cv-foot">
                 Open to forward-deployed, solutions, integration and AI engineering roles in Riyadh, Saudi Arabia and the GCC.
-                Portfolio and case studies: <a href="projects/atlas/index.html">Atlas AI</a> &middot;
+                Portfolio and case studies: <a href="projects/mizan/index.html">Mizan</a> &middot;
+                <a href="projects/atlas/index.html">Atlas AI</a> &middot;
                 <a href="projects/tawseem/index.html">Tawseem</a> &middot;
                 <a href="projects/najm-cold-chain/index.html">Najm Cold Chain</a> &middot;
                 <a href="projects/anmg-hr-copilot/index.html">ANMG HR Copilot</a> &middot;

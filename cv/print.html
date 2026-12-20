@@ -18,8 +18,8 @@
   body{
     font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
     color:var(--ink);
-    font-size:8.8pt;
-    line-height:1.32;
+    font-size:8.55pt;
+    line-height:1.28;
     -webkit-print-color-adjust:exact;
     print-color-adjust:exact;
   }
@@ -111,9 +111,9 @@
   DevOps, and 80+ published apps.</strong> I embed with customer teams, map how the work is really done, integrate
   the systems they already run, and ship AI-assisted products end-to-end &mdash; discovery &rarr; prototype &rarr;
   production &mdash; with evaluation, guardrails and human-in-the-loop controls. I have shipped mobile and backend
-  products for Saudi companies and GCC clients, built Saudi-context FDE projects (enterprise knowledge, healthcare
-  claims, cold chain, HR policy, retail support), and communicate natively in Arabic and professionally in English.
-  Open to relocation to Riyadh / Saudi Arabia.
+  products for Saudi companies and GCC clients, built Saudi-context FDE projects (tender qualification, enterprise
+  knowledge, healthcare claims, cold chain, HR policy, retail support), and communicate natively in Arabic and
+  professionally in English. Open to relocation to Riyadh / Saudi Arabia.
 </p>
 
 <section class="section">
@@ -134,6 +134,27 @@
 
 <section class="section">
   <h2>Selected FDE Projects</h2>
+  <div class="project">
+    <h3>Mizan &mdash; Agentic Tender Qualification &amp; Compliance Copilot</h3>
+    <div class="p-sub">Independent FDE portfolio project &middot; Saudi procurement simulation &middot; 2026</div>
+    <p>
+      Built a bilingual EN/AR tender qualification copilot for a fictional Saudi infrastructure contractor: Google ADK
+      sequential agents over two private MCP servers, deterministic compliance/commercial scoring, EN/AR guardrails
+      and a mandatory human approval gate.
+    </p>
+    <p>
+      <strong>Architecture:</strong> ADK <code>SequentialAgent</code> (intake &rarr; compliance &rarr; commercial
+      &rarr; strategy) with per-agent MCP tool allowlists; the deterministic engine owns 13 rule types, BOQ costing,
+      bid bond, working-capital gap and the bid/conditional-bid/no-bid decision, and governance rejects mismatched
+      agent tickets. <strong>Result:</strong> conditional bid 80.5 and no-bid 50.3 on two synthetic tenders; 29 tests;
+      offline eval gate 8/8 positives, 4/4 negatives rejected (mean 4.941); local Ollama judge 8/8, 4/4, mean 5.0;
+      container built and smoke-tested locally.
+    </p>
+    <p class="stack">
+      <strong>Stack:</strong> Python, Google ADK, MCP, FastAPI, SQLite, Docker, Cloud Build, Cloud Run, Terraform,
+      Vertex AI (production path), GitHub Actions. &nbsp;<strong>Case study:</strong> mhamdimno.github.io/mywebsite/projects/mizan/
+    </p>
+  </div>
   <div class="project">
     <h3>Atlas AI &mdash; Enterprise Knowledge Assistant</h3>
     <div class="p-sub">Independent FDE portfolio project &middot; Saudi enterprise simulation (Sadeem Group) &middot; 2026</div>
@@ -351,8 +372,8 @@
     <p><strong>Swift &amp; iOS:</strong> Swift, SwiftUI, UIKit, Objective-C, MVVM, VIPER, Clean Architecture, TDD, Auto Layout, CallKit, maps, in-app purchases, QR scanning, localization, Firebase, Fastlane, Codemagic, App Store release.</p>
     <p><strong>Flutter &amp; Dart:</strong> Flutter, Dart, Bloc, Cubit, GetX, Provider, Riverpod, Mason, Flutter Web, clean architecture, payments, maps, background tasks, custom UI, QR scanning, App Store &amp; Google Play release.</p>
     <p><strong>Laravel &amp; Backend:</strong> Laravel, PHP, REST APIs, MySQL, Node.js, FastAPI, Flask, Pydantic, WebSockets, Webhooks, authentication, retries, rate limits, data pipelines, SQLite, PostgreSQL, payments (Stripe, Apple Pay, Google Pay), PDF/e-mail parsing, admin panels.</p>
-    <p><strong>DevOps &amp; Cloud:</strong> AWS, Azure, GCP, Vertex AI, Docker, Kubernetes, Linux, Git, GitHub Actions, CI/CD, Fastlane, Codemagic, logging, monitoring, observability, cost optimization.</p>
-    <p><strong>Agentic AI &amp; LLM:</strong> LLMs, prompt engineering, RAG, embeddings, vector search, vector databases (pgvector, Chroma, Pinecone), structured outputs, tool/function calling, AI agents, multi-agent orchestration, ReAct, Plan-and-Execute, agent state &amp; memory, LangChain, LangGraph, LlamaIndex, CrewAI, Google ADK, OpenAI Agents SDK, MCP (Model Context Protocol), model integration, guardrails, AI evaluation, AI observability.</p>
+    <p><strong>DevOps &amp; Cloud:</strong> AWS, Azure, GCP, Google Cloud Run, Vertex AI, Docker, Kubernetes, Terraform, Linux, Git, GitHub Actions, CI/CD, Fastlane, Codemagic, logging, monitoring, observability, cost optimization.</p>
+    <p><strong>Agentic AI &amp; LLM:</strong> LLMs, prompt engineering, RAG, embeddings, vector search, vector databases (pgvector, Chroma, Pinecone), structured outputs, tool/function calling, AI agents, multi-agent orchestration, ReAct, Plan-and-Execute, agent state &amp; memory, LangChain, LangGraph, LlamaIndex, CrewAI, Google ADK, OpenAI Agents SDK, MCP (Model Context Protocol), model integration, guardrails, AI evaluation, LLM-as-judge, AI observability.</p>
     <p><strong>AI Dev Tools:</strong> Cursor, Claude Code, Codex, GitHub Copilot, Vertex AI, OpenAI / Claude / Gemini APIs.</p>
     <p><strong>Languages:</strong> Swift, Dart, PHP, Python, TypeScript, JavaScript, SQL, Objective-C, Bash; Java &amp; Go (working knowledge).</p>
     <p><strong>Automation:</strong> n8n, Node.js functions, cron, webhooks, Google Sheets, Slack, email automation, workflow orchestration, human approval, retries, audit logging.</p>
@@ -387,6 +408,7 @@
 
 <p class="note">
   Portfolio and case studies: <a href="https://mhamdimno.github.io/mywebsite/">mhamdimno.github.io/mywebsite</a> &middot;
+  <a href="https://mhamdimno.github.io/mywebsite/projects/mizan/">Mizan</a> &middot;
   <a href="https://mhamdimno.github.io/mywebsite/projects/atlas/">Atlas AI</a> &middot;
   <a href="https://mhamdimno.github.io/mywebsite/projects/tawseem/">Tawseem</a> &middot;
   <a href="https://mhamdimno.github.io/mywebsite/projects/najm-cold-chain/">Najm Cold Chain</a> &middot;
