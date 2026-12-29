@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 540">
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a2b7ef"/></pattern>
+<linearGradient id="blue" x2="1" y2="1"><stop stop-color="#779fff"/><stop offset=".6" stop-color="#255aff"/><stop offset="1" stop-color="#153ad6"/></linearGradient></defs>
+<rect width="520" height="540" rx="34" fill="#eaf0ff"/><rect width="520" height="540" rx="34" fill="url(#grid)"/>
+<path d="M60 148v238M460 148v238M260 40v460" stroke="#436bf0" stroke-dasharray="4 5"/>
+<g stroke="#153bc1" stroke-width="2">
+<g transform="translate(260 373) scale(1 .54) rotate(45)">
+<rect x="-130" y="-130" width="300" height="300" rx="34" fill="#153bc1"/>
+<rect x="-138" y="-138" width="300" height="300" rx="34" fill="#153bc1"/>
+<rect x="-146" y="-146" width="300" height="300" rx="34" fill="#153bc1"/>
+<rect x="-150" y="-150" width="300" height="300" rx="34" fill="url(#blue)"/>
+<path stroke="#7499ff" d="M-120 -130v260M-130 -120h260"/>
+<path stroke="#7499ff" d="M-90 -130v260M-130 -90h260"/>
+<path stroke="#7499ff" d="M-60 -130v260M-130 -60h260"/>
+<path stroke="#7499ff" d="M-30 -130v260M-130 -30h260"/>
+<path stroke="#7499ff" d="M0 -130v260M-130 0h260"/>
+<path stroke="#7499ff" d="M30 -130v260M-130 30h260"/>
+<path stroke="#7499ff" d="M60 -130v260M-130 60h260"/>
+<path stroke="#7499ff" d="M90 -130v260M-130 90h260"/>
+<path stroke="#7499ff" d="M120 -130v260M-130 120h260"/>
+</g>
+<g transform="translate(260 269) scale(1 .54) rotate(45)">
+<rect x="-130" y="-130" width="300" height="300" rx="34" fill="#a8c4ff"/>
+<rect x="-138" y="-138" width="300" height="300" rx="34" fill="#a8c4ff"/>
+<rect x="-146" y="-146" width="300" height="300" rx="34" fill="#a8c4ff"/>
+<rect x="-150" y="-150" width="300" height="300" rx="34" fill="white"/>
+<path stroke="#82aaff" d="M-120 -130v260M-130 -120h260"/>
+<path stroke="#82aaff" d="M-90 -130v260M-130 -90h260"/>
+<path stroke="#82aaff" d="M-60 -130v260M-130 -60h260"/>
+<path stroke="#82aaff" d="M-30 -130v260M-130 -30h260"/>
+<path stroke="#82aaff" d="M0 -130v260M-130 0h260"/>
+<path stroke="#82aaff" d="M30 -130v260M-130 30h260"/>
+<path stroke="#82aaff" d="M60 -130v260M-130 60h260"/>
+<path stroke="#82aaff" d="M90 -130v260M-130 90h260"/>
+<path stroke="#82aaff" d="M120 -130v260M-130 120h260"/>
+</g>
+<g transform="translate(260 165) scale(1 .54) rotate(45)">
+<rect x="-130" y="-130" width="300" height="300" rx="34" fill="#153bc1"/>
+<rect x="-138" y="-138" width="300" height="300" rx="34" fill="#153bc1"/>
+<rect x="-146" y="-146" width="300" height="300" rx="34" fill="#153bc1"/>
+<rect x="-150" y="-150" width="300" height="300" rx="34" fill="url(#blue)"/>
+<path stroke="white" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-58-44l-50 44 50 44M58-44l50 44-50 44M21-70l-42 140"/>
+</g>
+</g><g fill="#ff6424" stroke="#fff" stroke-width="3"><circle cx="60" cy="270" r="9"/><circle cx="460" cy="270" r="9"/><circle cx="260" cy="380" r="9"/></g>
+<g fill="#2149ca" font-family="monospace" font-size="12"><text x="24" y="32">FIG. 01</text><text x="366" y="515">SYSTEM LAYERS</text></g></svg>

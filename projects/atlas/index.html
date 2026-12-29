@@ -1,134 +1,25 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="utf-8">
-    <title>Portfolio | Atlas AI — Enterprise Knowledge Assistant</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Atlas AI — a bilingual Arabic/English enterprise knowledge assistant built for a fictional Saudi enterprise. FDE portfolio case study: cited RAG answers, deterministic guardrails, human-in-the-loop approvals.">
-
-    <!-- Template Google Fonts -->
-    <link href="https://fonts.googleapis.com/css?family=Poppins:400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,400i,600,600i,700" rel="stylesheet">
-
-    <!-- Template CSS Files -->
-    <link href="../../css/bootstrap.min.css" rel="stylesheet">
-    <link href="../../css/preloader.min.css" rel="stylesheet">
-    <link href="../../css/circle.css" rel="stylesheet">
-    <link href="../../css/font-awesome.min.css" rel="stylesheet">
-    <link href="../../css/fm.revealator.jquery.min.css" rel="stylesheet">
-    <link href="../../css/style.css" rel="stylesheet">
-
-    <style>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlas AI — Enterprise Knowledge Assistant | Mohamed Hamdino</title>
+<link rel="stylesheet" href="../../css/bootstrap.min.css"><link rel="stylesheet" href="../../css/font-awesome.min.css"><style>
         .blog-excerpt code { color: #6d28d9; background: #f5f2ff; padding: 1px 5px; border-radius: 4px; font-size: .9em; }
     </style>
+<link rel="stylesheet" href="../../css/studio.css">
+</head><body>
+<nav class="bar"><a class="logo" href="../../index.html"><b>MH</b> Mohamed Hamdino</a>
+<a href="../../index.html#work">Work</a><a href="../../about.html">About</a><a href="../../cv.html">CV</a><a class="dark" href="../../contact.html">Contact ↗</a></nav>
+<main class="detail"><a href="../../index.html#work">← All projects</a><article class="col-12">
 
-    <!-- Modernizr JS File -->
-    <script src="../../js/modernizr.custom.js"></script>
-</head>
-
-<body class="blog-post light">
-<!-- Header Starts -->
-<header class="header" id="navbar-collapse-toggle">
-    <!-- Fixed Navigation Starts -->
-    <ul class="icon-menu d-none d-lg-block revealator-slideup revealator-once revealator-delay1">
-        <li class="icon-box">
-            <i class="fa fa-home"></i>
-            <a href="../../index.html">
-                <h2>Home</h2>
-            </a>
-        </li>
-        <li class="icon-box">
-            <i class="fa fa-user"></i>
-            <a href="../../about.html">
-                <h2>About</h2>
-            </a>
-        </li>
-        <li class="icon-box">
-            <i class="fa fa-briefcase"></i>
-            <a href="../../portfolioIOS.html">
-                <h2>IOS</h2>
-            </a>
-        </li>
-        <li class="icon-box">
-            <i class="fa fa-briefcase"></i>
-            <a href="../../portfolioFlutter.html">
-                <h2>Flutter</h2>
-            </a>
-        </li>
-        <li class="icon-box">
-            <i class="fa fa-briefcase"></i>
-            <a href="../../portfolioLaravel.html">
-                <h2>Laravel</h2>
-            </a>
-        </li>
-        <li class="icon-box active">
-            <i class="fa fa-code"></i>
-            <a href="../../portfolioFDE.html">
-                <h2>FDE</h2>
-            </a>
-        </li>
-        <li class="icon-box">
-            <i class="fa fa-file-text-o"></i>
-            <a href="../../cv.html">
-                <h2>CV</h2>
-            </a>
-        </li>
-
-        <li class="icon-box">
-            <i class="fa fa-envelope-open"></i>
-            <a href="../../contact.html">
-                <h2>Contact</h2>
-            </a>
-        </li>
-    </ul>
-    <!-- Fixed Navigation Ends -->
-    <!-- Mobile Menu Starts -->
-    <nav role="navigation" class="d-block d-lg-none">
-        <div id="menuToggle">
-            <input type="checkbox" />
-            <span></span>
-            <span></span>
-            <span></span>
-            <ul class="list-unstyled" id="menu">
-                <li><a href="../../index.html"><i class="fa fa-home"></i><span>Home</span></a></li>
-                <li><a href="../../about.html"><i class="fa fa-user"></i><span>About</span></a></li>
-                <li><a href="../../portfolioIOS.html"><i class="fa fa-folder-open"></i><span>IOS</span></a></li>
-                <li><a href="../../portfolioFlutter.html"><i class="fa fa-folder-open"></i><span>Flutter</span></a></li>
-                <li><a href="../../portfolioLaravel.html"><i class="fa fa-folder-open"></i><span>Laravel</span></a></li>
-                <li class="active"><a href="../../portfolioFDE.html"><i class="fa fa-folder-open"></i><span>FDE</span></a></li>
-                <li><a href="../../cv.html"><i class="fa fa-file-text-o"></i><span>CV</span></a></li>
-
-                <li><a href="../../contact.html"><i class="fa fa-envelope-open"></i><span>Contact</span></a></li>
-            </ul>
-        </div>
-    </nav>
-    <!-- Mobile Menu Ends -->
-</header>
-<!-- Header Ends -->
-
-<!-- Page Title Starts -->
-<section class="title-section text-left text-sm-center revealator-slideup revealator-once revealator-delay1">
-    <h1><span>Atlas AI</span></h1>
-    <span class="title-bg">Portfolio</span>
-</section>
-<!-- Page Title Ends -->
-
-<!-- Main Content Starts -->
-<section class="main-content revealator-slideup revealator-once revealator-delay1">
-    <div class="container">
-        <div class="row">
-            <article class="col-12">
-                <!-- Meta Starts -->
                 <div class="meta open-sans-font">
                     <span class="date"><i class="fa fa-calendar"></i> 2026</span>
                     <span><i class="fa fa-tag"></i> FDE case study &middot; Saudi enterprise &middot; Arabic + English</span>
                     <span><i class="fa fa-flask"></i> Fictional client, synthetic data</span>
                 </div>
-                <!-- Meta Ends -->
 
-                <!-- Article Content Starts -->
-                <h1 class="text-uppercase text-capitalize">Atlas AI — Enterprise Knowledge Assistant</h1>
+
+
+                <h1>Atlas AI — Enterprise Knowledge Assistant</h1>
 
                 <video class="img-fluid" controls muted loop playsinline poster="../../img/projects/atlas.jpg">
                     <source src="demo-walkthrough.mp4" type="video/mp4">
@@ -285,27 +176,7 @@
                         <a href="../../contact.html">Get in touch</a>.
                     </p>
                 </div>
-                <!-- Article Content Ends -->
-            </article>
-        </div>
-    </div>
-</section>
-<!-- Main Content Ends -->
 
-<!-- Template JS Files -->
-<script src="../../js/jquery-3.5.0.min.js"></script>
-<script src="../../js/styleswitcher.js"></script>
-<script src="../../js/preloader.min.js"></script>
-<script src="../../js/fm.revealator.jquery.min.js"></script>
-<script src="../../js/imagesloaded.pkgd.min.js"></script>
-<script src="../../js/masonry.pkgd.min.js"></script>
-<script src="../../js/classie.js"></script>
-<script src="../../js/cbpGridGallery.js"></script>
-<script src="../../js/jquery.hoverdir.js"></script>
-<script src="../../js/popper.min.js"></script>
-<script src="../../js/bootstrap.js"></script>
-<script src="../../js/custom.js"></script>
-
-</body>
-
-</html>
+            </article></main>
+<footer><a href="mailto:mohumed.hamdino@gmail.com">mohumed.hamdino@gmail.com ↗</a><a href="https://github.com/mhamdimno">GitHub ↗</a><a href="https://www.linkedin.com/in/mohamed-hamdino-252979165/">LinkedIn ↗</a></footer>
+</body></html>
