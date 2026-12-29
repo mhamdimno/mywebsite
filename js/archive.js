@@ -1,8 +1,8 @@
 const buttons = [...document.querySelectorAll('button')]
 const search = document.querySelector('input')
 const cards = document.querySelectorAll('.card')
+const params = new URLSearchParams(location.search)
 function filter() {
-  const params = new URLSearchParams(location.search)
   const type = params.get('type') || 'All'
   const query = params.get('q') || ''
   search.value = query
@@ -18,9 +18,10 @@ function filter() {
 }
 function update(type) {
   const url = new URL(location.href)
-  if (type) url.searchParams.set('type', type)
-  url.searchParams.set('q', search.value)
-  history.replaceState(null, '', url)
+  if (type) params.set('type', type)
+  params.set('q', search.value)
+  url.search = params.toString()
+  if (url.protocol !== "file:") history.replaceState(null, '', url)
   filter()
 }
 buttons.forEach(b => b.onclick = () => update(b.textContent))
