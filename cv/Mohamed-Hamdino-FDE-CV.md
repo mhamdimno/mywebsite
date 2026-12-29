@@ -2,7 +2,7 @@
 
 **Forward Deployed Engineer · Swift · Flutter · Laravel · DevOps**
 
-Cairo, Egypt · +20 155 6666 389 · +966 53 845 7121 · mohumed.hamdino@gmail.com
+Cairo, Egypt · +20 155 6666 389 · mohumed.hamdino@gmail.com
 [LinkedIn](https://www.linkedin.com/in/mohamed-hamdino-252979165/) · [GitHub](https://github.com/mhamdimno) · [Portfolio](https://mhamdimno.github.io/mywebsite/) · [Udemy](https://www.udemy.com/user/mhamdino/)
 
 **Open to relocation:** Riyadh / Saudi Arabia / GCC · **Arabic** native · **English** professional · KSA client experience · **8 years** across Swift, Flutter, Laravel & DevOps
